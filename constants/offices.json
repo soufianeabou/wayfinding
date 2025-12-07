@@ -1,0 +1,4455 @@
+[
+  {
+    "category": "OFFICE OF THE PRESIDENT",
+    "items": [
+      {
+        "NAME": "BENSAID, Amine",
+        "EXT": "2001",
+        "DESIGNATION": "President",
+        "BUILDING": "1",
+        "OFFICE": "1st floor",
+        "Email": "A.Bensaid@aui.ma"
+      },
+      {
+        "NAME": "EL HAMDANI, Laila",
+        "EXT": "2005",
+        "DESIGNATION": "Executive Assistant",
+        "BUILDING": "1",
+        "OFFICE": "1st floor",
+        "Email": "L.Elhamdani@aui.ma"
+      },
+      {
+        "NAME": "MOKADDEME, Sanaa",
+        "EXT": "2008",
+        "DESIGNATION": "President's Office Manager",
+        "BUILDING": "1",
+        "OFFICE": "1st floor",
+        "Email": "S.Mokaddeme@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "OFFICE OF THE CHIEF OPERATING OFFICER",
+    "items": [
+      {
+        "NAME": "ES SALIH, Assia",
+        "EXT": "2006",
+        "DESIGNATION": "Chief Operating Officer’s Office Manager",
+        "BUILDING": "1",
+        "OFFICE": "1st floor",
+        "Email": "A.Essalih@aui.ma"
+      },
+      {
+        "NAME": "TOUHAMI, Yassir",
+        "EXT": "2009",
+        "DESIGNATION": "Chief Operating Officer",
+        "BUILDING": "1",
+        "OFFICE": "1st floor",
+        "Email": "Y.Touhami@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "OFFICE OF ADMISSION & OUTREACH",
+    "items": [
+      {
+        "NAME": "ATTI, Mohamed",
+        "EXT": "3667",
+        "DESIGNATION": "Admissions & Outreach Officer",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "M.atti@aui.ma"
+      },
+      {
+        "NAME": "BELHIRCH, Loubna",
+        "EXT": "2695",
+        "DESIGNATION": "Admissions & Outreach Officer",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "l.belhirch@aui.ma"
+      },
+      {
+        "NAME": "BRIOUA, Zineb",
+        "EXT": "2078",
+        "DESIGNATION": "Senior Admission & Outreach Officer",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "Z.Brioua@aui.ma"
+      },
+      {
+        "NAME": "ET-TOUALY, Mustafa",
+        "EXT": "2137",
+        "DESIGNATION": "Graduate Admission and Outreach Coordinator",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "M.Ettoualy@aui.ma"
+      },
+      {
+        "NAME": "KENDOUSSI, Mohammed",
+        "EXT": "2086",
+        "DESIGNATION": "Undergraduate Admission & Outreach Manager",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "M.Kendoussi@aui.ma"
+      },
+      {
+        "NAME": "LMORTAJI, Mohamed Amine",
+        "EXT": "2119",
+        "DESIGNATION": "Admissions & Outreach Officer",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "M.Lmortaji@aui.ma"
+      },
+      {
+        "NAME": "MADANE, Hajiba",
+        "EXT": "2075",
+        "DESIGNATION": "Admissions & Outreach Officer",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "H.Madane@aui.ma"
+      },
+      {
+        "NAME": "NASSIM, Mohamed",
+        "EXT": "2076",
+        "DESIGNATION": "Admissions Assistant",
+        "BUILDING": "1",
+        "OFFICE": "Admission & Outreach",
+        "Email": "M.Nassim@aui.ma"
+      },
+      {
+        "NAME": "OFFICE OF THE VICE PRESIDENT FOR ACADEMIC\nAFFAIRS"
+      },
+      {
+        "NAME": "MOUSTAGHFIR, Karim",
+        "EXT": "2143",
+        "DESIGNATION": "Assistant Vice President for Faculty Development and Organizational Effectiveness.",
+        "BUILDING": "8",
+        "OFFICE": "105",
+        "Email": "K.Moustaghfir@aui.ma"
+      },
+      {
+        "NAME": "SADIK, Fatima",
+        "EXT": "2024",
+        "DESIGNATION": "Assistant to the Vice President for Academic Affairs",
+        "BUILDING": "1",
+        "OFFICE": "116",
+        "Email": "F.Sadik@aui.ma"
+      },
+      {
+        "NAME": "SMITH, Kevin Scott",
+        "EXT": "3182",
+        "DESIGNATION": "Associate Vice President for Liberal Arts of the 21st Century",
+        "BUILDING": "7",
+        "OFFICE": "11",
+        "Email": "K.Smith@aui.ma"
+      },
+      {
+        "NAME": "TAYLOR, Christopher Schurman",
+        "EXT": "2025",
+        "DESIGNATION": "VPAA",
+        "BUILDING": "1",
+        "OFFICE": "116",
+        "Email": "CTaylor@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "ENROLLMENT SERVICES",
+    "items": [
+      {
+        "NAME": "ACHEHBOUNE, Amale",
+        "EXT": "2075",
+        "DESIGNATION": "Registration Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "A.Achehboune@aui.ma"
+      },
+      {
+        "NAME": "ALAOUI MHAMMEDI, Abdellah",
+        "EXT": "2173",
+        "DESIGNATION": "Financial Aid Coordinator",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "A.Mhammedi@aui.ma"
+      },
+      {
+        "NAME": "BERHMANE, Mohammed",
+        "EXT": "2038",
+        "DESIGNATION": "Financial Aid Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "M.berhmane@aui.ma"
+      },
+      {
+        "NAME": "CHAYABAYNOU, Dounia",
+        "EXT": "2128",
+        "DESIGNATION": "Academic Monitoring and Support Coordinator",
+        "BUILDING": "2",
+        "OFFICE": "Bldg 2/202",
+        "Email": "D.Chayabaynou@aui.ma"
+      },
+      {
+        "NAME": "DERKAOUI, Karima",
+        "EXT": "2174",
+        "DESIGNATION": "Registration Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "K.Derkaoui@aui.ma"
+      },
+      {
+        "NAME": "EL LEKHLIFI, Kaoutar",
+        "EXT": "2168",
+        "DESIGNATION": "Registration Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "K.Ellekhlifi@aui.ma"
+      },
+      {
+        "NAME": "EZZAHER, Fatima",
+        "EXT": "2327",
+        "DESIGNATION": "Registration Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "F.Ezzaher@aui.ma"
+      },
+      {
+        "NAME": "MANESSOUB, Oumayma",
+        "EXT": "2876",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "2",
+        "OFFICE": "Bldg 2/204",
+        "Email": "o.manessoub@aui.ma"
+      },
+      {
+        "NAME": "MOUJAHID, Smail",
+        "EXT": "2352",
+        "DESIGNATION": "Registrar and Assistant Director",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "S.Moujahid@aui.ma"
+      },
+      {
+        "NAME": "MOUSSAOUI, Najia",
+        "EXT": "2172",
+        "DESIGNATION": "Financial Aid Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "Na.Moussaoui@aui.ma"
+      },
+      {
+        "NAME": "OUANAIM, Latifa",
+        "EXT": "2307",
+        "DESIGNATION": "Assistant Dean of Student Affairs, in Charge of Student Support\nServices & Director",
+        "BUILDING": "2",
+        "OFFICE": "Bldg 2/205",
+        "Email": "L.Ouanaim@aui.ma"
+      },
+      {
+        "NAME": "OUBNI, Meryem",
+        "EXT": "2068",
+        "DESIGNATION": "Registration Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "M.Oubni@aui.ma"
+      },
+      {
+        "NAME": "OUMLAL, Driss",
+        "EXT": "2064",
+        "DESIGNATION": "Administrative clerk",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "D.Oumlal@aui.ma"
+      },
+      {
+        "NAME": "RACHIDI, Youssef",
+        "EXT": "2064",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "Y.Rachidi@aui.ma"
+      },
+      {
+        "NAME": "ZIZOUNE, Saida",
+        "EXT": "2175",
+        "DESIGNATION": "Registration Officer",
+        "BUILDING": "1",
+        "OFFICE": "Enrollment",
+        "Email": "S.Zizoune@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "DEVELOPMENT AND COMMUNICATION",
+    "items": [
+      {
+        "NAME": "BOUIA, Mohamed",
+        "EXT": "*2900",
+        "DESIGNATION": "Events Officer (Dev & Com)",
+        "BUILDING": "ACC",
+        "OFFICE": "Ground floor",
+        "Email": "M.Bouia@aui.ma"
+      },
+      {
+        "NAME": "DALIL, Hamza",
+        "EXT": "2197",
+        "DESIGNATION": "Chief Marketing officer in charge of Dev & Com and Outreach &\nAdmission",
+        "BUILDING": "2",
+        "OFFICE": "202",
+        "Email": "H.Dalil@aui.ma"
+      },
+      {
+        "NAME": "KAOUINI, Yassine",
+        "EXT": "2354",
+        "DESIGNATION": "Design and Layout Coordinator",
+        "BUILDING": "2",
+        "OFFICE": "203",
+        "Email": "Y.Kaouini@aui.ma"
+      },
+      {
+        "NAME": "MRHAILAF, Amal",
+        "EXT": "2033",
+        "DESIGNATION": "Alumni and Career Placement Officer",
+        "BUILDING": "2",
+        "OFFICE": "203",
+        "Email": "A.Mrhailaf@aui.ma"
+      },
+      {
+        "NAME": "TAOUFIQ, Abdelouhab",
+        "EXT": "2036",
+        "DESIGNATION": "Web Content & Events Coordinator",
+        "BUILDING": "2",
+        "OFFICE": "203",
+        "Email": "A.Taoufiq@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "OFFICE OF CHIEF FINANCIAL OFFICER",
+    "items": [
+      {
+        "NAME": "AGIDADE, Abdelkarim",
+        "EXT": "N/A",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "1",
+        "OFFICE": "116",
+        "Email": "A.Agidade@aui.ma"
+      },
+      {
+        "NAME": "ABOUELABBES, Assia",
+        "EXT": "2176",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "1",
+        "OFFICE": "116",
+        "Email": "A.Abouelabbes@aui.ma"
+      },
+      {
+        "NAME": "LAHLOU, Saad",
+        "EXT": "2018",
+        "DESIGNATION": "Chief Financial Officer",
+        "BUILDING": "1",
+        "OFFICE": "116",
+        "Email": "S.Lahlou@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "BUSINESS SERVICES",
+    "items": [
+      {
+        "NAME": "AAQUIL, Mounia",
+        "EXT": "2129",
+        "DESIGNATION": "Billing Supervisor",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "M.Aaquil@aui.ma"
+      },
+      {
+        "NAME": "BELGHITI ALAOUI, Siham",
+        "EXT": "2021",
+        "DESIGNATION": "Accounting Assistant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "S.Belghitialaoui@aui.ma"
+      },
+      {
+        "NAME": "BEN ABDALLAH, Karima",
+        "EXT": "2117",
+        "DESIGNATION": "Accounting Assistant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "K.Benabdallah@aui.ma"
+      },
+      {
+        "NAME": "BEN SEDDIK,  Abdelhak",
+        "EXT": "2209",
+        "DESIGNATION": "Assistant Chief Financial Officer & Director of Business Services",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "A.Benseddik@aui.ma"
+      },
+      {
+        "NAME": "CHATTINI, Abdelouahed",
+        "EXT": "2103",
+        "DESIGNATION": "Billing Clerk",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "A.Chattini@aui.ma"
+      },
+      {
+        "NAME": "DAHDAH, Aziza",
+        "EXT": "2368",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "A.Dahdah@aui.ma"
+      },
+      {
+        "NAME": "EL ADDOULI, Ahmed",
+        "EXT": "2029",
+        "DESIGNATION": "Accountant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "A.Eladdouli@aui.ma"
+      },
+      {
+        "NAME": "EL-KHADJI, Mohammed Tariq",
+        "EXT": "3137",
+        "DESIGNATION": "Accountant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "M.El-khadji@aui.ma"
+      },
+      {
+        "NAME": "EL KHARRAK, Zineb",
+        "EXT": "3140",
+        "DESIGNATION": "Accountant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "Z.Elkharrak@aui.ma"
+      },
+      {
+        "NAME": "KHAY, Nadia",
+        "EXT": "2159",
+        "DESIGNATION": "Cash & Billing Coordinator",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "N.Khay@aui.ma"
+      },
+      {
+        "NAME": "MOUAKKA, Mohammed",
+        "EXT": "2069",
+        "DESIGNATION": "Accounting Assistant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "M.Mouakka@aui.ma"
+      },
+      {
+        "NAME": "MOUHOU, Rhizlane",
+        "EXT": "2582",
+        "DESIGNATION": "Accounting Assistant",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "R.Mouhou@aui.ma"
+      },
+      {
+        "NAME": "RHANNAI, El Makhtar",
+        "EXT": "2017",
+        "DESIGNATION": "Payroll & Accounting Manager",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "E.Rhannai@aui.ma"
+      },
+      {
+        "NAME": "RHIOUI, Samira",
+        "EXT": "2132",
+        "DESIGNATION": "Cash Desk Supervisor",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "S.Rhioui@aui.ma"
+      },
+      {
+        "NAME": "SEGHIR, Aziz",
+        "EXT": "4002",
+        "DESIGNATION": "Administrative Clerk",
+        "BUILDING": "1",
+        "OFFICE": "Ground floor",
+        "Email": "A.Seghir@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "PURCHASING",
+    "items": [
+      {
+        "NAME": "ALLAM, Abdenbi",
+        "EXT": "3145",
+        "DESIGNATION": "Inventory Controller",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "A.Allam@aui.ma"
+      },
+      {
+        "NAME": "AMAANE, Said",
+        "EXT": "2445",
+        "DESIGNATION": "Stock Room Clerk",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "S.Amaane@aui.ma"
+      },
+      {
+        "NAME": "DRAOUI, Mohamed",
+        "EXT": "2314",
+        "DESIGNATION": "Purchaser",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "M.Draoui@aui.ma"
+      },
+      {
+        "NAME": "EL MAKRANI, Lahcen",
+        "EXT": "2370",
+        "DESIGNATION": "Stock Conroller",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "E.Elmakrani@aui.ma"
+      },
+      {
+        "NAME": "GHEZALA, Khalid",
+        "EXT": "2601",
+        "DESIGNATION": "Purchaser",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "K.Ghezala@aui.ma"
+      },
+      {
+        "NAME": "KIFAHI, Adiba",
+        "EXT": "2439",
+        "DESIGNATION": "Purchaser",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "A.Kifahi@aui.ma"
+      },
+      {
+        "NAME": "LAMCHIRAH, Mourad",
+        "EXT": "3156",
+        "DESIGNATION": "Stock Room Clerk",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "M.Lamchirah@aui.ma"
+      },
+      {
+        "NAME": "NOUAMANI, Said",
+        "EXT": "3168/3152",
+        "DESIGNATION": "Director of Procurement and Infrastructure Development",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "S.nouamani@aui.ma"
+      },
+      {
+        "NAME": "OUMAIDI, Lhoussaine",
+        "EXT": "2028",
+        "DESIGNATION": "Purchaser",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "L.Oumaidi@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "SECURITY AND SAFETY",
+    "items": [
+      {
+        "NAME": "AANOUZ, Abdeslam",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Aanouz@aui.ma"
+      },
+      {
+        "NAME": "AFFOUT, Abdellah",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Affout@aui.ma"
+      },
+      {
+        "NAME": "AIT CHARROU, Rachid",
+        "EXT": "2323",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "R.Aitcherrou@aui.ma"
+      },
+      {
+        "NAME": "AL BAKHOUCHI, El Houssain",
+        "EXT": "2323",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "E.Elbakhouchi@aui.ma"
+      },
+      {
+        "NAME": "AMSSAADI, El HACHMI",
+        "EXT": "2022",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "13",
+        "OFFICE": "NA",
+        "Email": "E.Amsaadi@aui.ma"
+      },
+      {
+        "NAME": "AOUJIL, Riad",
+        "EXT": "2165",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "R.Aoujil@aui.ma"
+      },
+      {
+        "NAME": "BOULZIHER, Abderrazzak",
+        "EXT": "4050",
+        "DESIGNATION": "Controller Assistant",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Boulziher@aui.ma"
+      },
+      {
+        "NAME": "BOUTAZA, Rachid",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "R.Boutaza@aui.ma"
+      },
+      {
+        "NAME": "CHEKERNI, Hamid",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "H.Chkerni@aui.ma"
+      },
+      {
+        "NAME": "DAHABI, Driss",
+        "EXT": "3137",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "D.Dahbi@aui.ma"
+      },
+      {
+        "NAME": "EL ARFAOUI, El Houssain",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "E.Elarfaoui@aui.ma"
+      },
+      {
+        "NAME": "EL BENAISSI, Driss",
+        "EXT": "4031",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "Azrou Center",
+        "OFFICE": "NA",
+        "Email": "D.Benaissi@aui.ma"
+      },
+      {
+        "NAME": "EL FAIZI, Mohammed",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "M.Elfaizi@aui.ma"
+      },
+      {
+        "NAME": "EL MAAROUFI, Driss",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "D.Elmaaroufi@aui.ma"
+      },
+      {
+        "NAME": "FARSSI, Ahmed",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Farssi@aui.ma"
+      },
+      {
+        "NAME": "FAZAZI, Jamila",
+        "EXT": "2161",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "J.Fazazi@aui.ma"
+      },
+      {
+        "NAME": "GHOUANE, Abdelaziz",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Ghouane@aui.ma"
+      },
+      {
+        "NAME": "HADIN, Said",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "S.Hadin@aui.ma"
+      },
+      {
+        "NAME": "HAMIDI, Sidi Abdallah",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "S.Hamidi@aui.ma"
+      },
+      {
+        "NAME": "IJAOUTEN, Said",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "S.Ijaouten@aui.ma"
+      },
+      {
+        "NAME": "IRZI, Morade",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "M.Irzi@aui.ma"
+      },
+      {
+        "NAME": "JABOUR, Abderrahman",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Jabour@aui.ma"
+      },
+      {
+        "NAME": "KHETTARI, El-Mokhtar",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "M.Khattari@aui.ma"
+      },
+      {
+        "NAME": "LAGHNIMI, Rachid",
+        "EXT": "2163",
+        "DESIGNATION": "Director",
+        "BUILDING": "9",
+        "OFFICE": "2",
+        "Email": "R.Laghnimi@aui.ma"
+      },
+      {
+        "NAME": "LASFAR, El Hassan",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "E.Lasfar@aui.ma"
+      },
+      {
+        "NAME": "LEMRABET, Mohamed",
+        "EXT": "3137",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "M.Lemrabet@aui.ma"
+      },
+      {
+        "NAME": "LEMSIAH, Abdeslam",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Lamsieh@aui.ma"
+      },
+      {
+        "NAME": "LEMSIAH, Ali",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "Ali.Lemsiah@aui.ma"
+      },
+      {
+        "NAME": "MALIKI, Moulay El Mustapha",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "M.Maliki@aui.ma"
+      },
+      {
+        "NAME": "MENANI, Abderrahmane",
+        "EXT": "2323",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Menani@aui.ma"
+      },
+      {
+        "NAME": "MENNANE, Abdelkhalek",
+        "EXT": "2323",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Menane@aui.ma"
+      },
+      {
+        "NAME": "OUAKKI, Hicham",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "H.Ouakki@aui.ma"
+      },
+      {
+        "NAME": "OUAKRIM, El Houssain",
+        "EXT": "2222",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "E.Ouakrim@aui.ma"
+      },
+      {
+        "NAME": "OUDDAF, Bouchra",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "B.Ouddaf@aui.ma"
+      },
+      {
+        "NAME": "OUSSETTI, SMAIL",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "I.Oussetti@aui.ma"
+      },
+      {
+        "NAME": "ROUAH, Ibrahim",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "B.Rouah@aui.ma"
+      },
+      {
+        "NAME": "SALIM, Nourdine",
+        "EXT": "2161",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "N.Salim@aui.ma"
+      },
+      {
+        "NAME": "SAMIH, Abdelkader",
+        "EXT": "2022",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "13",
+        "OFFICE": "NA",
+        "Email": "A.Samih@aui.ma"
+      },
+      {
+        "NAME": "SEKOURI, Hassan",
+        "EXT": "4031",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "Azrou Center",
+        "OFFICE": "NA",
+        "Email": "H.Sekouri@aui.ma"
+      },
+      {
+        "NAME": "TOUDGHI, Abdelali",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Toudghi@aui.ma"
+      },
+      {
+        "NAME": "YASSINE, Zineb",
+        "EXT": "2071",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "9",
+        "OFFICE": "4",
+        "Email": "Z.Yassine@aui.ma"
+      },
+      {
+        "NAME": "YCHEN, Driss",
+        "EXT": "2222",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "D.Ychen@aui.ma"
+      },
+      {
+        "NAME": "ZIANI, Abdeslam",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Ziani@aui.ma"
+      },
+      {
+        "NAME": "ZIATE, Abdesselam",
+        "EXT": "2222",
+        "DESIGNATION": "Security Supervisor",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Ziate@aui.ma"
+      },
+      {
+        "NAME": "ZNIBIL, El Mehdi",
+        "EXT": "2222",
+        "DESIGNATION": "Security Agent",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "E.Znibel@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "GROUNDS AND MAINTENANCE SERVICES",
+    "items": [
+      {
+        "NAME": "AKROUT, Brahim",
+        "EXT": "2697",
+        "DESIGNATION": "Car Fleet Supervisor",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "B.Akrout@aui.ma"
+      },
+      {
+        "NAME": "BENABDALLAH, Hassane",
+        "EXT": "2881",
+        "DESIGNATION": "Quality & Methods Manager",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "H.Benabdallah@aui.ma"
+      },
+      {
+        "NAME": "BOUHA, Soumia",
+        "EXT": "2636",
+        "DESIGNATION": "Cleaning Supervisor",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "S.Bouha@aui.ma"
+      },
+      {
+        "NAME": "DADA, Lahcen",
+        "EXT": "2699",
+        "DESIGNATION": "Construction Projects Supervisor",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "L.dada@aui.ma"
+      },
+      {
+        "NAME": "HALKHAMS, Hassan",
+        "EXT": "2600",
+        "DESIGNATION": "GMHelp Operator",
+        "BUILDING": "33",
+        "OFFICE": "Ground floor",
+        "Email": "H.Halkhams@aui.ma"
+      },
+      {
+        "NAME": "JADID, Mohammed",
+        "EXT": "2690",
+        "DESIGNATION": "Director",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "M.Jadid@aui.ma"
+      },
+      {
+        "NAME": "KAOUATIR, My Younes",
+        "EXT": "2638",
+        "DESIGNATION": "Construction Projects Supervisor",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "M.kaouatir@aui.ma"
+      },
+      {
+        "NAME": "MITOUILLI, Ezzaki",
+        "EXT": "2880",
+        "DESIGNATION": "Plumbing. air-conditioning and welding services Manager",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "M.Ezzaki@aui.ma"
+      },
+      {
+        "NAME": "MOULAHARBI, Lekbira",
+        "EXT": "2637",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "L.Moulaharbi@aui.ma"
+      },
+      {
+        "NAME": "OU-BAKALLA, Farid",
+        "EXT": "2653",
+        "DESIGNATION": "Car Fleet Maintenance Supervisor",
+        "BUILDING": "12",
+        "OFFICE": "Ground floor",
+        "Email": "F.Oubakalla@aui.ma"
+      },
+      {
+        "NAME": "OUFEDNA, El Hassane",
+        "EXT": "2600",
+        "DESIGNATION": "GMHelp Operator",
+        "BUILDING": "33",
+        "OFFICE": "Ground floor",
+        "Email": "H.oufedna@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "HUMAN ENGAGEMENT & GROWTH OFFICE",
+    "items": [
+      {
+        "NAME": "AJROUH, Layla",
+        "EXT": "3397",
+        "DESIGNATION": "Project Manager",
+        "BUILDING": "14",
+        "OFFICE": "1st floor",
+        "Email": "L.Ajrouh@aui.ma"
+      },
+      {
+        "NAME": "LAZAAR, Siham",
+        "EXT": "2130",
+        "DESIGNATION": "Insurance Officer",
+        "BUILDING": "14",
+        "OFFICE": "1st floor",
+        "Email": "S.Lazaar@aui.ma"
+      },
+      {
+        "NAME": "SALHI, Abdellah",
+        "EXT": "2133",
+        "DESIGNATION": "HR Assistant",
+        "BUILDING": "14",
+        "OFFICE": "1st floor",
+        "Email": "A.Salhi@aui.ma"
+      },
+      {
+        "NAME": "SARRAF, Lamya",
+        "EXT": "2187",
+        "DESIGNATION": "HR Assistant",
+        "BUILDING": "14",
+        "OFFICE": "1st floor",
+        "Email": "L.Sarraf@aui.ma"
+      },
+      {
+        "NAME": "MRABTI, Rachid",
+        "EXT": "2189",
+        "DESIGNATION": "HR Officer",
+        "BUILDING": "14",
+        "OFFICE": "1st floor",
+        "Email": "R.Mrabti@aui.ma"
+      },
+      {
+        "NAME": "TOANE, Abdellah",
+        "EXT": "2147",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "14",
+        "OFFICE": "1st floor",
+        "Email": "A.Toane@aui.ma"
+      },
+      {
+        "NAME": "ZBIRI, Houda",
+        "EXT": "2986",
+        "DESIGNATION": "Chief Human Engagement and Growth Officer",
+        "BUILDING": "14",
+        "OFFICE": "1st floor",
+        "Email": "H.Zbiri@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "INFORMATION TECHNOLOGY SERVICES",
+    "items": [
+      {
+        "NAME": "AIT MOULAY CHERIF, My Ahmed",
+        "EXT": "2483",
+        "DESIGNATION": "Systems Infrastructure Administrator",
+        "BUILDING": "9",
+        "OFFICE": "203",
+        "Email": "A.Cherif@aui.ma"
+      },
+      {
+        "NAME": "ANEFLOUS, Najem",
+        "EXT": "2407",
+        "DESIGNATION": "Phone Operator",
+        "BUILDING": "9",
+        "OFFICE": "9",
+        "Email": "N.Aneflous@aui.ma"
+      },
+      {
+        "NAME": "BABNOU, Mohamed",
+        "EXT": "2431",
+        "DESIGNATION": "Audio/Video Officer",
+        "BUILDING": "17",
+        "OFFICE": "Régie",
+        "Email": "M.Babnou@aui.ma"
+      },
+      {
+        "NAME": "BAHOUM, Reda",
+        "EXT": "2443",
+        "DESIGNATION": "Service Desk Senior Technician",
+        "BUILDING": "9",
+        "OFFICE": "203",
+        "Email": "R.Bahoum@aui.ma"
+      },
+      {
+        "NAME": "BELKADI, Zakarya",
+        "EXT": "2419",
+        "DESIGNATION": "Communication and Collaboration Platform Administrator",
+        "BUILDING": "9",
+        "OFFICE": "205",
+        "Email": "Z.Belkadi@aui.ma"
+      },
+      {
+        "NAME": "BELLIZI, Rachid",
+        "EXT": "2467",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "9",
+        "OFFICE": "207",
+        "Email": "R.Bellizi@aui.ma"
+      },
+      {
+        "NAME": "BENHAMMOU, Said",
+        "EXT": "2432",
+        "DESIGNATION": "Service Desk Coordinator",
+        "BUILDING": "9",
+        "OFFICE": "1",
+        "Email": "S.Benhammou@aui.ma"
+      },
+      {
+        "NAME": "BETTAHI, Abdelkarim",
+        "EXT": "N/A",
+        "DESIGNATION": "ERP System Developer",
+        "BUILDING": "9",
+        "OFFICE": "203",
+        "Email": "A.Bettahi@aui.ma"
+      },
+      {
+        "NAME": "BOUANANE, Lamiae",
+        "EXT": "2415",
+        "DESIGNATION": "ERP System Administrator",
+        "BUILDING": "9",
+        "OFFICE": "202",
+        "Email": "L.Bouanane@aui.ma"
+      },
+      {
+        "NAME": "BOUQDIR, Abdenbi",
+        "EXT": "2401",
+        "DESIGNATION": "Phone System Administrator",
+        "BUILDING": "4",
+        "OFFICE": "Data Center",
+        "Email": "A.Bouqdir@aui.ma"
+      },
+      {
+        "NAME": "CHAIBI, Driss",
+        "EXT": "2412",
+        "DESIGNATION": "Systems Infrastructure Manager",
+        "BUILDING": "9",
+        "OFFICE": "208",
+        "Email": "D.Chaibi@aui.ma"
+      },
+      {
+        "NAME": "CHERKAOUI, Ahmed",
+        "EXT": "2411",
+        "DESIGNATION": "Senior Network Administrator",
+        "BUILDING": "9",
+        "OFFICE": "201",
+        "Email": "A.Cherkaoui@aui.ma"
+      },
+      {
+        "NAME": "ES SAHLI, Abdelhadi",
+        "EXT": "2405",
+        "DESIGNATION": "Service Desk Technician",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "A.Es-sahli@aui.ma"
+      },
+      {
+        "NAME": "FADILI, Jamila",
+        "EXT": "2478",
+        "DESIGNATION": "Copy Center Assistant",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "J.Fadili@aui.ma"
+      },
+      {
+        "NAME": "HARROUD, Hamid",
+        "EXT": "2402",
+        "DESIGNATION": "Director/Associate Professor",
+        "BUILDING": "9",
+        "OFFICE": "210",
+        "Email": "H.Harroud@aui.ma"
+      },
+      {
+        "NAME": "KARROUMI, Mounir",
+        "EXT": "2449",
+        "DESIGNATION": "Service Desk Officer",
+        "BUILDING": "9",
+        "OFFICE": "203",
+        "Email": "M.Karroumi@aui.ma"
+      },
+      {
+        "NAME": "KTIF, Rachid",
+        "EXT": "2416",
+        "DESIGNATION": "Communication & Collaboration Platform Administrator",
+        "BUILDING": "9",
+        "OFFICE": "205",
+        "Email": "R.Ktif@aui.ma"
+      },
+      {
+        "NAME": "LAMIDIDI, Hamid",
+        "EXT": "2418",
+        "DESIGNATION": "DBA and Systems Reporting Administrator",
+        "BUILDING": "9",
+        "OFFICE": "203",
+        "Email": "H.Lamididi@aui.ma"
+      },
+      {
+        "NAME": "LAMIRI, Khalid",
+        "EXT": "2409",
+        "DESIGNATION": "ITS HelpDesk Officer",
+        "BUILDING": "9",
+        "OFFICE": "5",
+        "Email": "K.Lamiri@aui.ma"
+      },
+      {
+        "NAME": "MOUJ, El Hassan",
+        "EXT": "2407",
+        "DESIGNATION": "Phone Operator",
+        "BUILDING": "9",
+        "OFFICE": "9",
+        "Email": "E.Mouj@aui.ma"
+      },
+      {
+        "NAME": "TADLAOUI, Kamal",
+        "EXT": "2408",
+        "DESIGNATION": "Network & Telecom Manager",
+        "BUILDING": "9",
+        "OFFICE": "201",
+        "Email": "K.Tadlaoui@aui.ma"
+      },
+      {
+        "NAME": "ZARWAL, Nazha",
+        "EXT": "2404",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "9",
+        "OFFICE": "211",
+        "Email": "N.Zarwal@aui.ma"
+      },
+      {
+        "NAME": "ZEROUAL, Driss",
+        "EXT": "2413",
+        "DESIGNATION": "Systems Infrastructure Administrator",
+        "BUILDING": "4",
+        "OFFICE": "Data Center",
+        "Email": "D.Zeroual@aui.ma"
+      },
+      {
+        "NAME": "ZNIBIL, Mohammed",
+        "EXT": "2440",
+        "DESIGNATION": "Electrical & Network wiring Technician",
+        "BUILDING": "33",
+        "OFFICE": "NA",
+        "Email": "M.Znibel@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "OFFICE OF INTERNATIONAL PROGRAMS",
+    "items": [
+      {
+        "NAME": "BENMANSOUR, Khadija",
+        "EXT": "2056",
+        "DESIGNATION": "Inbound Study Abroad Advisor",
+        "BUILDING": "10",
+        "OFFICE": "Ground floor",
+        "Email": "K.Benmansour@aui.ma"
+      },
+      {
+        "NAME": "EL-BRAHMI, Imane",
+        "EXT": "3179",
+        "DESIGNATION": "MEPI TLU Project Manager",
+        "BUILDING": "10",
+        "OFFICE": "Ground floor",
+        "Email": "I.Elbrahmi@aui.ma"
+      },
+      {
+        "NAME": "EL KHROUFI, Ayman",
+        "EXT": "2065",
+        "DESIGNATION": "Outbound Study Abroad Advisor",
+        "BUILDING": "10",
+        "OFFICE": "Ground floor",
+        "Email": "A.Elkhroufi@aui.ma"
+      },
+      {
+        "NAME": "EL- MAHDI, Asmae",
+        "EXT": "2270",
+        "BUILDING": "10",
+        "OFFICE": "Ground floor",
+        "Email": "A.Elmahdi@aui.ma"
+      },
+      {
+        "NAME": "EL MAKTOUB, Abderrafie",
+        "EXT": "2010",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "10",
+        "OFFICE": "Ground floor",
+        "Email": "A.Elmaktoub@aui.ma"
+      },
+      {
+        "NAME": "HOTTEL BURKHART, Nancy Greene",
+        "EXT": "N/A",
+        "DESIGNATION": "Consultant for Journaling Project & Annual Interviews & Report",
+        "BUILDING": "10",
+        "OFFICE": "Ground floor",
+        "Email": "N.Hottel@aui.ma"
+      },
+      {
+        "NAME": "SEILSTAD, Brian David",
+        "EXT": "2905",
+        "DESIGNATION": "Director of Internationalization & Partenerships",
+        "BUILDING": "10",
+        "OFFICE": "Ground floor",
+        "Email": "B.Seilstad@aui.ma"
+      },
+      {
+        "NAME": "OFFICE OF INSTITUTIONAL RESEARCH AND\nEFFECTIVENESS"
+      },
+      {
+        "NAME": "BEL FEKIH,  My Cherif",
+        "EXT": "2125",
+        "DESIGNATION": "Executive Director for Institutional Research and Effectiveness",
+        "BUILDING": "15",
+        "OFFICE": "First floor",
+        "Email": "C.Belfekih@aui.ma"
+      },
+      {
+        "NAME": "EL FILALI, Mohamed Ben Abdelkrim",
+        "EXT": "2976",
+        "DESIGNATION": "Director of Internal Audit and Business Control",
+        "BUILDING": "15",
+        "OFFICE": "Ground floor",
+        "Email": "M.Elfilali@aui.ma"
+      },
+      {
+        "NAME": "GHOMRI, Imad",
+        "EXT": "3176",
+        "DESIGNATION": "Data Analyst",
+        "BUILDING": "15",
+        "OFFICE": "LR10",
+        "Email": "I.Ghomri@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "PRESIDENTIAL INTERNS",
+    "items": [
+      {
+        "NAME": "BRUNS, Simon",
+        "EXT": "3677",
+        "DESIGNATION": "Presidential Intern (ACCRED)",
+        "BUILDING": "8B",
+        "OFFICE": "316",
+        "Email": "s.Bruns@aui.ma"
+      },
+      {
+        "NAME": "ODHEGOLO, Mafeni",
+        "EXT": "3677",
+        "DESIGNATION": "Presidential Intern (OIRE)",
+        "BUILDING": "8B",
+        "OFFICE": "316",
+        "Email": "m.odhegolo@aui.ma"
+      },
+      {
+        "NAME": "TERRAZAS CARRILLO, Frida",
+        "EXT": "N/A",
+        "DESIGNATION": "Presidential Intern (VPAA)",
+        "BUILDING": "TBC",
+        "OFFICE": "TBC",
+        "Email": "f.terrazascarrillo@aui.ma"
+      },
+      {
+        "NAME": "HAMIDU, Hauwa",
+        "EXT": "3133",
+        "DESIGNATION": "Presidential Intern (HCC)",
+        "BUILDING": "10",
+        "OFFICE": "HCC upstairs",
+        "Email": "h.hamidu@aui.ma"
+      },
+      {
+        "NAME": "HUTTE, Meagan",
+        "EXT": "2012 -3133",
+        "DESIGNATION": "Presidential Intern (HCC)",
+        "BUILDING": "HCC-SHSS",
+        "OFFICE": "8 SHSS – 10 HCC",
+        "Email": "m.hutte@aui.ma"
+      },
+      {
+        "NAME": "BULAC, Carmen",
+        "EXT": "3677",
+        "DESIGNATION": "Presidential Intern (HCC)",
+        "BUILDING": "UHP/8B",
+        "OFFICE": "316",
+        "Email": "c.bulac@aui.ma"
+      },
+      {
+        "NAME": "SANCHEZ, Clara",
+        "EXT": "2183",
+        "DESIGNATION": "Presidential Intern (HCC)",
+        "BUILDING": "15",
+        "OFFICE": "1st Floor",
+        "Email": "c.sanchez@aui.ma"
+      },
+      {
+        "NAME": "VILLELA, Carisa",
+        "EXT": "2011",
+        "DESIGNATION": "Presidential Intern (HCC)",
+        "BUILDING": "2",
+        "OFFICE": "203",
+        "Email": "c.villela@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "LIBRARY  (Mohammed VI Library)",
+    "items": [
+      {
+        "NAME": "AZAOU, Mustapha",
+        "EXT": "2183",
+        "DESIGNATION": "Technical Processing Assistant/Building Agent",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "M.Azaou@aui.ma"
+      },
+      {
+        "NAME": "EL AKKILI, Khawla",
+        "EXT": "2170",
+        "DESIGNATION": "Library Assistant",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "K.Elakkili@aui.ma"
+      },
+      {
+        "NAME": "EL FADIL, Mohamed",
+        "EXT": "2023",
+        "DESIGNATION": "Bookstore Supervisor",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "M.Elfadil@aui.ma"
+      },
+      {
+        "NAME": "EL FATA, Sanaa",
+        "EXT": "2183",
+        "DESIGNATION": "Library Assistant",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "S.Elfata@aui.ma"
+      },
+      {
+        "NAME": "IDRISSI, Zahra",
+        "EXT": "2190",
+        "DESIGNATION": "Assistant to the Director",
+        "BUILDING": "15",
+        "OFFICE": "1st floor",
+        "Email": "Z.idrissi@aui.ma"
+      },
+      {
+        "NAME": "HADRE, Fatima",
+        "EXT": "2170",
+        "DESIGNATION": "Library Assistant",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "F.Hadre@aui.ma"
+      },
+      {
+        "NAME": "KAL-LA, Hanae",
+        "EXT": "2170",
+        "DESIGNATION": "Library Assistant",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "H.Kal-la@aui.ma"
+      },
+      {
+        "NAME": "KARKOUR, Hanane",
+        "EXT": "2170",
+        "DESIGNATION": "User Services Supervisor",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "H.Karkour@aui.ma"
+      },
+      {
+        "NAME": "LOTFI,  Abdelhamid",
+        "EXT": "N/A",
+        "DESIGNATION": "Project Manager for Library Staff Training: Procedures & Automation",
+        "BUILDING": "15",
+        "OFFICE": "1st floor",
+        "Email": "A.Lotfi@aui.ma"
+      },
+      {
+        "NAME": "LOVE, Paul Mitchell",
+        "EXT": "2171",
+        "DESIGNATION": "Director & Associate Professor (SHSS)",
+        "BUILDING": "15",
+        "OFFICE": "1st floor",
+        "Email": "P.Love@aui.ma"
+      },
+      {
+        "NAME": "MATLAOUI, Hajar",
+        "EXT": "2170",
+        "DESIGNATION": "Library Assistant",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "H.Matlaoui@aui.ma"
+      },
+      {
+        "NAME": "ZEGRANE, Rachid",
+        "EXT": "2169",
+        "DESIGNATION": "Library Technical Coordinator & System Librarian",
+        "BUILDING": "15",
+        "OFFICE": "NA",
+        "Email": "R.Zegrane@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "STUDENT AFFAIRS",
+    "items": [
+      {
+        "NAME": "AKHOUBI, Youssef",
+        "EXT": "2663",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "2",
+        "OFFICE": "1st floor",
+        "Email": "Y.Akhoubi@aui.ma"
+      },
+      {
+        "NAME": "BOUANANI, Amal",
+        "EXT": "2031",
+        "DESIGNATION": "Project Manager",
+        "BUILDING": "2",
+        "OFFICE": "1st floor",
+        "Email": "A.Bouanani@aui.ma"
+      },
+      {
+        "NAME": "BOUKHARE, Imane",
+        "EXT": "2104",
+        "DESIGNATION": "Intern in Counseling",
+        "BUILDING": "2",
+        "OFFICE": "1st floor",
+        "Email": "I.Boukhare@aui.ma"
+      },
+      {
+        "NAME": "ETTAHRI MOUSSALIT, Ghita",
+        "EXT": "2104",
+        "DESIGNATION": "Head of Student Listening Unit",
+        "BUILDING": "2",
+        "OFFICE": "1st floor",
+        "Email": "G.Ettahri@aui.ma"
+      },
+      {
+        "NAME": "EL OUEDGHIRI IDRISSI, Mohammed",
+        "EXT": "2417",
+        "DESIGNATION": "Student Affairs IT Coordinator",
+        "BUILDING": "2",
+        "OFFICE": "1st floor",
+        "Email": "M.Elouedghiri@aui.ma"
+      },
+      {
+        "NAME": "FATMI, Abdessamad",
+        "EXT": "2035",
+        "DESIGNATION": "Dean for Student Affairs",
+        "BUILDING": "2",
+        "OFFICE": "1st floor",
+        "Email": "A.Fatmi@aui.ma"
+      },
+      {
+        "NAME": "OUHADI, Hassane",
+        "EXT": "2979",
+        "DESIGNATION": "Administrative Clerk",
+        "BUILDING": "2",
+        "OFFICE": "1st floor",
+        "Email": "H.ouhadi@aui.ma"
+      },
+      {
+        "NAME": "STUBANAS, Kathryn Ember",
+        "EXT": "2157",
+        "DESIGNATION": "AUI Counselor",
+        "BUILDING": "8B",
+        "OFFICE": "309",
+        "Email": "k.stubanas@aui.ma"
+      },
+      {
+        "NAME": "TOUFIQ, Jallal",
+        "EXT": "2034",
+        "DESIGNATION": "Part-time Psychological Consultant",
+        "BUILDING": "6",
+        "OFFICE": "108",
+        "Email": "J.Toufiq@aui.ma"
+      },
+      {
+        "NAME": "VEYSSIERE, Aure Florence",
+        "EXT": "2034",
+        "DESIGNATION": "Assistant Professor/Counselor",
+        "BUILDING": "6",
+        "OFFICE": "108",
+        "Email": "A.Veyssiere@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "HOUSING & RESIDENTIAL LIFE",
+    "items": [
+      {
+        "NAME": "AZELMAD, Rahma",
+        "EXT": "3333",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "38",
+        "OFFICE": "Lobby",
+        "Email": "R.Azelmad@aui.ma"
+      },
+      {
+        "NAME": "BERRIANE, Abdellah",
+        "EXT": "3363",
+        "DESIGNATION": "Housing Guest Coordinator",
+        "BUILDING": "ACC",
+        "OFFICE": "Reception",
+        "Email": "A.Berriane@aui.ma"
+      },
+      {
+        "NAME": "BOULAID, Fouad",
+        "EXT": "2066",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "38",
+        "OFFICE": "Lobby",
+        "Email": "F.Boulaid@aui.ma"
+      },
+      {
+        "NAME": "CHBIHI HOSSNI, Anass",
+        "EXT": "2053",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "38",
+        "OFFICE": "Lobby",
+        "Email": "A.Chbihihossni@aui.ma"
+      },
+      {
+        "NAME": "EL AKKAOUI, Mohammed",
+        "EXT": "2045",
+        "DESIGNATION": "Off-Campus Residences Manager",
+        "BUILDING": "Off campus",
+        "OFFICE": "3, Bldg 7",
+        "Email": "M.Elakkaoui@aui.ma"
+      },
+      {
+        "NAME": "EL ASRI,  Soumia",
+        "EXT": "3333",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "38",
+        "OFFICE": "Lobby",
+        "Email": "S.Elasri@aui.ma"
+      },
+      {
+        "NAME": "EL ASRI, Rabha",
+        "EXT": "3301",
+        "DESIGNATION": "Supervisor of the Downtown Residence",
+        "BUILDING": "Dowtown",
+        "OFFICE": "Ground floor",
+        "Email": "R.Elasri@aui.ma"
+      },
+      {
+        "NAME": "EL KACHMARI, Farida",
+        "EXT": "3333",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "38",
+        "OFFICE": "Lobby",
+        "Email": "F.Elkachmari@aui.ma"
+      },
+      {
+        "NAME": "HAJANI, Mohamed",
+        "EXT": "3333/2053",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "38",
+        "OFFICE": "Lobby",
+        "Email": "M.Hajani@aui.ma"
+      },
+      {
+        "NAME": "HATMI, Younes",
+        "EXT": "3333/2053",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "ACC",
+        "OFFICE": "Ground floor",
+        "Email": "Y.Hatmi@aui.ma"
+      },
+      {
+        "NAME": "HERRAR, Adnan",
+        "EXT": "2053",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "38",
+        "OFFICE": "Lobby",
+        "Email": "A.Herrar@aui.ma"
+      },
+      {
+        "NAME": "IGUEDAREN, Khadija",
+        "EXT": "2063",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "ACC",
+        "OFFICE": "Ground floor",
+        "Email": "K.Iguedaren@aui.ma"
+      },
+      {
+        "NAME": "MEJDOUB, Fatima",
+        "EXT": "2077",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "38",
+        "OFFICE": "Ground floor",
+        "Email": "F.Mejdoub@aui.ma"
+      },
+      {
+        "NAME": "NAJI AMRANI, Mohamed Abdelmounir",
+        "EXT": "3000",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "39",
+        "OFFICE": "Ground floor",
+        "Email": "M.Naji@aui.ma"
+      },
+      {
+        "NAME": "NOUAMANI, Hamid",
+        "EXT": "2062",
+        "DESIGNATION": "Associate Housing and Residence Life Manager.",
+        "BUILDING": "39",
+        "OFFICE": "Ground floor",
+        "Email": "H.Nouamani@aui.ma"
+      },
+      {
+        "NAME": "OUAMCHI, Mounir",
+        "EXT": "2061",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "39",
+        "OFFICE": "Ground floor",
+        "Email": "M.Ouamchi@aui.ma"
+      },
+      {
+        "NAME": "OUYIDIR, Abdelmounaim",
+        "EXT": "3300",
+        "DESIGNATION": "Hall Director",
+        "BUILDING": "39",
+        "OFFICE": "Ground floor",
+        "Email": "A.Ouyidir@aui.ma"
+      },
+      {
+        "NAME": "ZAKARI, Mohammed",
+        "EXT": "2037",
+        "DESIGNATION": "Housing Guest Coordinator",
+        "BUILDING": "39",
+        "OFFICE": "Ground floor",
+        "Email": "M.Zakari@aui.ma"
+      },
+      {
+        "NAME": "ZIATE, Hamid",
+        "EXT": "*2407",
+        "DESIGNATION": "Housing Receptionist",
+        "BUILDING": "ACC",
+        "OFFICE": "Ground floor",
+        "Email": "H.ziat@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "ATHLETICS",
+    "items": [
+      {
+        "NAME": "BOUCHANINE, Nadia",
+        "EXT": "2592",
+        "DESIGNATION": "Administrative Assistant and Lifeguard",
+        "BUILDING": "14",
+        "OFFICE": "2nd floor",
+        "Email": "N.Bouchanine@aui.ma"
+      },
+      {
+        "NAME": "ACHERROUA,  Hamid",
+        "EXT": "2022",
+        "DESIGNATION": "Pool Lifeguard",
+        "BUILDING": "13",
+        "OFFICE": "Swimming pool Office",
+        "Email": "H.Acherroua@aui.ma"
+      },
+      {
+        "NAME": "EL ABIAD,  Noureddine",
+        "EXT": "2022",
+        "DESIGNATION": "Pool Lifeguard",
+        "BUILDING": "13",
+        "OFFICE": "Swimming pool Office",
+        "Email": "N.Elabiad@aui.ma"
+      },
+      {
+        "NAME": "EL HADRI,  Khalifa",
+        "EXT": "2592",
+        "DESIGNATION": "Equipment and Facility Offficer",
+        "BUILDING": "14",
+        "OFFICE": "2nd floor",
+        "Email": "K.Elhadri@aui.ma"
+      },
+      {
+        "NAME": "KAMANE, Adel",
+        "EXT": "2015",
+        "DESIGNATION": "Director of Athletics and Campus Life",
+        "BUILDING": "14",
+        "OFFICE": "2nd floor",
+        "Email": "A.Kamane@aui.ma"
+      },
+      {
+        "NAME": "LOUNE,  Mostafa",
+        "EXT": "3698",
+        "DESIGNATION": "Fitness Officer",
+        "BUILDING": "13",
+        "OFFICE": "Fitness Center\nReception",
+        "Email": "M.Loune@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "CAMPUS STORE",
+    "items": [
+      {
+        "NAME": "BENZIDI, Salem",
+        "EXT": "2072",
+        "BUILDING": "2",
+        "OFFICE": "Ground floor",
+        "Email": "S.Benzidi@aui.ma"
+      },
+      {
+        "NAME": "KHALEF, Marouane",
+        "EXT": "2020",
+        "DESIGNATION": "Campus-store Cashier",
+        "BUILDING": "2",
+        "OFFICE": "Ground floor",
+        "Email": "M.khalef@aui.ma"
+      },
+      {
+        "NAME": "WAHID, Amina",
+        "EXT": "2020",
+        "DESIGNATION": "Campus-store Cashier",
+        "BUILDING": "2",
+        "OFFICE": "Ground floor",
+        "Email": "A.Wahid@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "HEALTH CENTER",
+    "items": [
+      {
+        "NAME": "ASLAF, Mounia",
+        "EXT": "2055",
+        "DESIGNATION": "Physician",
+        "BUILDING": "26",
+        "OFFICE": "Health Center",
+        "Email": "M.Aslaf@aui.ma"
+      },
+      {
+        "NAME": "CHOUHANI, Wafa",
+        "EXT": "2055",
+        "DESIGNATION": "Intern Physician",
+        "BUILDING": "26",
+        "OFFICE": "Health Center"
+      },
+      {
+        "NAME": "EL HIMDI, Reda",
+        "EXT": "2055",
+        "DESIGNATION": "Intern Physician",
+        "BUILDING": "26",
+        "OFFICE": "Health Center"
+      },
+      {
+        "NAME": "EL MAJDOUBI, Fatima",
+        "EXT": "2057",
+        "DESIGNATION": "Nurse",
+        "BUILDING": "26",
+        "OFFICE": "Health Center",
+        "Email": "F.Elmajdoubi@aui.ma"
+      },
+      {
+        "NAME": "GHAZAL, Siham",
+        "EXT": "2057",
+        "DESIGNATION": "Nurse",
+        "BUILDING": "26",
+        "OFFICE": "Health Center",
+        "Email": "S.Ghazal@aui.ma"
+      },
+      {
+        "NAME": "GUENNOUN, Adnane",
+        "EXT": "2055",
+        "DESIGNATION": "Physician and Health Center Manager",
+        "BUILDING": "26",
+        "OFFICE": "Health Center",
+        "Email": "A.Guennoun@aui.ma"
+      },
+      {
+        "NAME": "HAMDAOUI, Yassine",
+        "EXT": "2055",
+        "DESIGNATION": "Intern Physician",
+        "BUILDING": "26",
+        "OFFICE": "Health Center"
+      },
+      {
+        "NAME": "MAKHSOU, Ghizlane",
+        "EXT": "2057",
+        "DESIGNATION": "Nurse",
+        "BUILDING": "26",
+        "OFFICE": "Health Center",
+        "Email": "G.Makhsou@aui.ma"
+      },
+      {
+        "NAME": "MARJANI, Sanae",
+        "EXT": "2452",
+        "DESIGNATION": "Student Insurance Coordinator",
+        "BUILDING": "26",
+        "OFFICE": "Health Center",
+        "Email": "S.Marjani@aui.ma"
+      },
+      {
+        "NAME": "OUAKKI, Meriem",
+        "EXT": "2057",
+        "DESIGNATION": "Nurse",
+        "BUILDING": "26",
+        "OFFICE": "Health Center",
+        "Email": "M.Ouakki@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "STUDENT ACTIVITIES",
+    "items": [
+      {
+        "NAME": "ACHEHBOUNE, Fatima Ezahra",
+        "EXT": "2904",
+        "DESIGNATION": "Community Involvement Officer",
+        "BUILDING": "14",
+        "OFFICE": "1",
+        "Email": "F.Achehboune@aui.ma"
+      },
+      {
+        "NAME": "AKKATI, Chaimae",
+        "EXT": "3302",
+        "DESIGNATION": "SAO Manager",
+        "BUILDING": "2",
+        "OFFICE": "First Floor",
+        "Email": "C.akkati@aui.ma"
+      },
+      {
+        "NAME": "BOUNASSER, Ayoub",
+        "EXT": "3222",
+        "DESIGNATION": "Student Engagement Officer",
+        "BUILDING": "2",
+        "OFFICE": "First Floor",
+        "Email": "ay.bounasser@aui.ma"
+      },
+      {
+        "NAME": "EL AYACHI, Loubna",
+        "EXT": "2767",
+        "DESIGNATION": "Student Events Coordinator",
+        "BUILDING": "2",
+        "OFFICE": "First Floor",
+        "Email": "L.Elayachi@aui.ma"
+      },
+      {
+        "NAME": "OUABBOU, Driss",
+        "EXT": "2903",
+        "DESIGNATION": "Administrative Clerk",
+        "BUILDING": "2",
+        "OFFICE": "First Floor",
+        "Email": "D.Ouabbou@aui.ma"
+      },
+      {
+        "NAME": "ZEKRI, Salaheddine",
+        "EXT": "2013",
+        "BUILDING": "14",
+        "OFFICE": "1",
+        "Email": "S.Zekri@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "AZROU CENTER",
+    "items": [
+      {
+        "NAME": "BELOUAK, Mohamed",
+        "EXT": "3674",
+        "DESIGNATION": "Assistant Financier",
+        "BUILDING": "Azrou Center",
+        "OFFICE": "NA",
+        "Email": "M.Belouak@aui.ma"
+      },
+      {
+        "NAME": "HERRAR, Naima",
+        "EXT": "2338",
+        "DESIGNATION": "Training Agent/Administrative Assistant",
+        "BUILDING": "Azrou Center",
+        "OFFICE": "NA",
+        "Email": "N.Herrar@aui.ma"
+      },
+      {
+        "NAME": "IDRISSI, El Mehdi",
+        "EXT": "3684",
+        "DESIGNATION": "Trainer and Training Coordinator",
+        "BUILDING": "Azrou Cetner",
+        "OFFICE": "NA",
+        "Email": "E.Idrissi@aui.ma"
+      },
+      {
+        "NAME": "SALHI, Ali",
+        "EXT": "2696",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "Azrou Cetner",
+        "OFFICE": "NA",
+        "Email": "A.Salhi@aui.ma"
+      },
+      {
+        "NAME": "SDOUQI, Bader",
+        "EXT": "2135",
+        "DESIGNATION": "Trainer and IT technician",
+        "BUILDING": "Azrou Center",
+        "OFFICE": "NA",
+        "Email": "B.Sdouqi@aui.ma"
+      },
+      {
+        "NAME": "SETFAOUI, Hassan",
+        "EXT": "2696",
+        "DESIGNATION": "Supervisor",
+        "BUILDING": "Azrou Center",
+        "OFFICE": "NA",
+        "Email": "H.Setfaoui@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "MOSQUE",
+    "items": [
+      {
+        "NAME": "BERKAYA, Rachid",
+        "EXT": "2978",
+        "DESIGNATION": "Meuzzin",
+        "BUILDING": "16",
+        "OFFICE": "Mosque",
+        "Email": "R.Berkaya@aui.ma"
+      },
+      {
+        "NAME": "EL KHAOUA, Zakaria",
+        "EXT": "2180",
+        "DESIGNATION": "Imam",
+        "BUILDING": "16",
+        "OFFICE": "Mosque",
+        "Email": "Z.Elkhaoua@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "DINING SERVICES AND ACC",
+    "items": [
+      {
+        "NAME": "CHRA, Nada",
+        "EXT": "2016",
+        "DESIGNATION": "Dev & Com Officer",
+        "BUILDING": "ACC",
+        "OFFICE": "Ground floor",
+        "Email": "N.Chra@aui.ma"
+      },
+      {
+        "NAME": "HAFID, Hicham",
+        "EXT": "2709",
+        "DESIGNATION": "Dining Services Manager & ACC Supervisor",
+        "BUILDING": "3",
+        "OFFICE": "NA",
+        "Email": "H.Hafid@aui.ma"
+      },
+      {
+        "NAME": "SLAOUI, Zakariae",
+        "EXT": "2709",
+        "DESIGNATION": "Dining Services Assistant",
+        "BUILDING": "3",
+        "OFFICE": "NA",
+        "Email": "Z.Slaoui@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "FACULTY CLUB",
+    "items": [
+      {
+        "NAME": "BOUALAM, Bahija",
+        "EXT": "2094",
+        "DESIGNATION": "Cook Assistant",
+        "BUILDING": "Faculty Club",
+        "OFFICE": "NA",
+        "Email": "B.Boualam@aui.ma"
+      },
+      {
+        "NAME": "REBAA,  Milouda",
+        "EXT": "2094",
+        "DESIGNATION": "Cook",
+        "BUILDING": "Faculty Club",
+        "OFFICE": "NA",
+        "Email": "M.Rebaa@aui.ma"
+      },
+      {
+        "NAME": "JABBARI, Hassan",
+        "EXT": "2094",
+        "DESIGNATION": "Faculty Club Manager",
+        "BUILDING": "Faculty Club",
+        "OFFICE": "NA",
+        "Email": "H.Jabbari@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "SCHOOLS AND CENTERS",
+    "items": []
+  },
+  {
+    "category": "LANGUAGE CENTER",
+    "items": [
+      {
+        "NAME": "ABDELGHANI, Chafik",
+        "EXT": "3297",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "215",
+        "Email": "C.Abdelghani@aui.ma"
+      },
+      {
+        "NAME": "ABOUELAZM, Omar A",
+        "EXT": "3144",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "4",
+        "OFFICE": "111",
+        "Email": "O.Abouelazm@aui.ma"
+      },
+      {
+        "NAME": "AKASSRI, Khawla",
+        "EXT": "2457",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8",
+        "OFFICE": "8",
+        "Email": "K.Akassri@aui.ma"
+      },
+      {
+        "NAME": "AZENNOUD, Abderrahman",
+        "EXT": "2339",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "214",
+        "Email": "A.Azennoud@aui.ma"
+      },
+      {
+        "NAME": "BERGHABI, Hajar",
+        "EXT": "3307",
+        "DESIGNATION": "Part-Time Teacher",
+        "BUILDING": "8B",
+        "OFFICE": "302",
+        "Email": "Ha.Berghabi@aui.ma"
+      },
+      {
+        "NAME": "BERRADA, Adil",
+        "EXT": "3745",
+        "DESIGNATION": "Part-Time Teacher",
+        "BUILDING": "4",
+        "OFFICE": "109",
+        "Email": "Ad.Berrada@aui.ma"
+      },
+      {
+        "NAME": "BOULAHNANE, Saad",
+        "EXT": "3297",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "4",
+        "Email": "S.Boulahnane@aui.ma"
+      },
+      {
+        "NAME": "BOUNOU, Abdelmounaim",
+        "EXT": "3745",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "4",
+        "OFFICE": "109",
+        "Email": "Ab.Bounou@aui.ma"
+      },
+      {
+        "NAME": "BOUTAHAR, Youssef",
+        "EXT": "3306",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "8B",
+        "OFFICE": "302",
+        "Email": "Yo.Boutahar@aui.ma"
+      },
+      {
+        "NAME": "DAOUDI, Mimoun",
+        "EXT": "3304",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "8B",
+        "OFFICE": "303",
+        "Email": "Mi.Daoudi@aui.ma"
+      },
+      {
+        "NAME": "DEVIER, Melissa. Dominique",
+        "EXT": "2561",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "110",
+        "Email": "M.DEVIER@aui.ma"
+      },
+      {
+        "NAME": "EL ABBADI, Loubna",
+        "EXT": "2060",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "215",
+        "Email": "L.Elabbadi@aui.ma"
+      },
+      {
+        "NAME": "EL HASSANI, Aziz",
+        "EXT": "3290",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "214",
+        "Email": "A.Elhassani@aui.ma"
+      },
+      {
+        "NAME": "EL KANDOUSSI, Mohamed",
+        "EXT": "N/A",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "5",
+        "OFFICE": "104",
+        "Email": "M.Elkandoussi@aui.ma"
+      },
+      {
+        "NAME": "JELLAL, Amine",
+        "EXT": "2192",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "10",
+        "OFFICE": "102",
+        "Email": "A.Jallal@aui.ma"
+      },
+      {
+        "NAME": "KASMI, Mohamed",
+        "EXT": "3308",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "8B",
+        "OFFICE": "205",
+        "Email": "Mo.Kasmi@aui.ma"
+      },
+      {
+        "NAME": "KHEJJOU, Ali",
+        "EXT": "2421",
+        "DESIGNATION": "Director/Faculty",
+        "BUILDING": "8",
+        "OFFICE": "6",
+        "Email": "A.Khejjou@aui.ma"
+      },
+      {
+        "NAME": "KIBAL, Bouchaib",
+        "EXT": "2430",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "10",
+        "OFFICE": "102",
+        "Email": "B.Kibal@aui.ma"
+      },
+      {
+        "NAME": "LAMRINI, Hasnaa",
+        "EXT": "2116",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "110",
+        "Email": "Ha.Lamrini@aui.ma"
+      },
+      {
+        "NAME": "LOUKILI, Souad",
+        "EXT": "2966",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "2",
+        "Email": "S.Loukili@aui.ma"
+      },
+      {
+        "NAME": "MAAZOUZ, Karima",
+        "EXT": "2420",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "8",
+        "OFFICE": "5",
+        "Email": "K.Maazouz@aui.ma"
+      },
+      {
+        "NAME": "MADANI-ALAOUI, Sadik",
+        "EXT": "N/A",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "5",
+        "OFFICE": "104",
+        "Email": "S.Madanialaoui@aui.ma"
+      },
+      {
+        "NAME": "MARZAK, Meriem",
+        "EXT": "3306",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "8B",
+        "OFFICE": "303",
+        "Email": "M.Marzak@aui.ma"
+      },
+      {
+        "NAME": "NACIRI, Hayat",
+        "EXT": "2177",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "8B",
+        "OFFICE": "213",
+        "Email": "Hayat.Naciri@aui.ma"
+      },
+      {
+        "NAME": "OUAJJOU, El Mustapha",
+        "EXT": "3191",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "5",
+        "OFFICE": "4",
+        "Email": "E.Ouajjou@aui.ma"
+      },
+      {
+        "NAME": "OUAKRIME, Yasmine",
+        "EXT": "2458",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "109",
+        "Email": "Y.Ouakrime@aui.ma"
+      },
+      {
+        "NAME": "OUBOUMERRAD, Said",
+        "EXT": "2455",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8",
+        "OFFICE": "113",
+        "Email": "S.Ouboumerrad@aui.ma"
+      },
+      {
+        "NAME": "REYNOLDS, Melyssa Lynn",
+        "EXT": "3144",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "4",
+        "OFFICE": "111",
+        "Email": "M.Reynolds@aui.ma"
+      },
+      {
+        "NAME": "SAVOIE, Aurore Marie Therese",
+        "EXT": "2458",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "109",
+        "Email": "A.Savoie@aui.ma"
+      },
+      {
+        "NAME": "SEBTI,  Ibtissama",
+        "EXT": "2457",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8",
+        "OFFICE": "8",
+        "Email": "I.Sebti@aui.ma"
+      },
+      {
+        "NAME": "SEKKAL, Khadija",
+        "EXT": "3305",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "8B",
+        "OFFICE": "303",
+        "Email": "K.Sekkal@aui.ma"
+      },
+      {
+        "NAME": "STORTI,  Giovanna",
+        "EXT": "2435",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8",
+        "OFFICE": "112",
+        "Email": "G.Storti@aui.ma"
+      },
+      {
+        "NAME": "TAHTAH, Jade",
+        "EXT": "2118",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "2",
+        "Email": "J.Tahtah@aui.ma"
+      },
+      {
+        "NAME": "TESFA-YOHANNES, Athina W M",
+        "EXT": "3144",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "4",
+        "OFFICE": "111",
+        "Email": "A.Tesfa-Yohannes@aui.ma"
+      },
+      {
+        "NAME": "TLEMCANI - MEKAOUI, Hafid",
+        "EXT": "2429",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8",
+        "OFFICE": "4",
+        "Email": "H.Mekaoui@aui.ma"
+      },
+      {
+        "NAME": "WILDSCHUT, Jacob Adrianus",
+        "EXT": "2455",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8",
+        "OFFICE": "113",
+        "Email": "J.Wildschut@aui.ma"
+      },
+      {
+        "NAME": "YACHOULTI, Mohamed",
+        "EXT": "3307",
+        "DESIGNATION": "Part-Time",
+        "BUILDING": "8B",
+        "OFFICE": "302",
+        "Email": "M.Yachoulti@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "SCHOOL OF BUSINESS ADMINISTRATION",
+    "items": [
+      {
+        "NAME": "ABBASI, Ghazanfer Ali",
+        "EXT": "3516",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "311",
+        "Email": "G.AliAbbasi@aui.ma"
+      },
+      {
+        "NAME": "ABOUHAZIM, Kawtar",
+        "EXT": "2374",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "4",
+        "Email": "K.Abouhazim@aui.ma"
+      },
+      {
+        "NAME": "ABRACHE, Jawad",
+        "EXT": "2335",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8B",
+        "OFFICE": "313",
+        "Email": "J.Abrache@aui.ma"
+      },
+      {
+        "NAME": "ADHIKARI, Tamana",
+        "EXT": "2308",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "111",
+        "Email": "T.Adhikari@aui.ma"
+      },
+      {
+        "NAME": "AKAABOUNE, Adil",
+        "EXT": "2437",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "10",
+        "OFFICE": "5",
+        "Email": "A.Akaaboune@aui.ma"
+      },
+      {
+        "NAME": "ALI, Islam Mohammad",
+        "EXT": "3162",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "112",
+        "Email": "i.ali@aui.ma"
+      },
+      {
+        "NAME": "ALLALI, Brahim",
+        "EXT": "3517",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "311",
+        "Email": "B.Allali@aui.ma"
+      },
+      {
+        "NAME": "ALLEN, Meredith",
+        "EXT": "Online",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "Online",
+        "OFFICE": "Online",
+        "Email": "M.Allen@aui.ma"
+      },
+      {
+        "NAME": "BAKLACI, Hasan Fehmi",
+        "EXT": "2317",
+        "DESIGNATION": "SBA Dean",
+        "BUILDING": "11",
+        "OFFICE": "1",
+        "Email": "H.baklaci@aui.ma"
+      },
+      {
+        "NAME": "BOUMAHDI, Aziza",
+        "EXT": "2311",
+        "DESIGNATION": "Dean's Assistant",
+        "BUILDING": "11",
+        "OFFICE": "1",
+        "Email": "A.Boumahdi@aui.ma"
+      },
+      {
+        "NAME": "AZELMAD, Rachida",
+        "EXT": "2692",
+        "DESIGNATION": "Assistant Project Manager",
+        "BUILDING": "11",
+        "OFFICE": "10",
+        "Email": "Ra.Azelmad@aui.ma"
+      },
+      {
+        "NAME": "AGUENAOU, Samir",
+        "EXT": "2315",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "11",
+        "OFFICE": "102",
+        "Email": "S.Aguenaou@aui.ma"
+      },
+      {
+        "NAME": "BAIJOU, Ahmad",
+        "EXT": "2332",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "11",
+        "OFFICE": "112",
+        "Email": "A.Baijou@aui.ma"
+      },
+      {
+        "NAME": "BELHAJ, Mohammed",
+        "EXT": "3506",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "212",
+        "Email": "Mo.Belhaj@aui.ma"
+      },
+      {
+        "NAME": "BEN RQYA, Yassine",
+        "EXT": "2382",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "108",
+        "Email": "Y.Benrqya@aui.ma"
+      },
+      {
+        "NAME": "BENHAYOUN, Issam",
+        "EXT": "3506",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "212",
+        "Email": "I.benhayoun@aui.ma"
+      },
+      {
+        "NAME": "BENNANI BOUCHIBA, Abdelhamid",
+        "EXT": "2014",
+        "DESIGNATION": "Lecturer of Marketing",
+        "BUILDING": "11",
+        "OFFICE": "107",
+        "Email": "A.Bennani@aui.ma"
+      },
+      {
+        "NAME": "BOUAOUISS, Hayat",
+        "EXT": "2313",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "11",
+        "OFFICE": "10",
+        "Email": "H.Bouaouiss@aui.ma"
+      },
+      {
+        "NAME": "BOUHAFRA, Mounsif",
+        "EXT": "3505",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "211",
+        "Email": "M.bouhafra@aui.ma"
+      },
+      {
+        "NAME": "BOUZEKRI, Hind",
+        "EXT": "2478",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "4",
+        "OFFICE": "201",
+        "Email": "H.Bouzekri@aui.ma"
+      },
+      {
+        "NAME": "CHETIOUI, Youssef",
+        "EXT": "2376",
+        "DESIGNATION": "Assistant Professor/ SBA Undergraduate Coordinator",
+        "BUILDING": "11",
+        "OFFICE": "109",
+        "Email": "Y.Chetioui@aui.ma"
+      },
+      {
+        "NAME": "DOGANLAR, Murat",
+        "EXT": "3508",
+        "DESIGNATION": "Full Professor",
+        "BUILDING": "8B",
+        "OFFICE": "301",
+        "Email": "M.Doganlar@aui.ma"
+      },
+      {
+        "NAME": "EL BEZZARI, Nazih",
+        "EXT": "2312",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "11",
+        "OFFICE": "110",
+        "Email": "N.Elbezzari@aui.ma"
+      },
+      {
+        "NAME": "EL HASSAK, Said",
+        "EXT": "3505",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "211",
+        "Email": "S.Elhassak@aui.ma"
+      },
+      {
+        "NAME": "EL GARAH, Ouafaa",
+        "EXT": "3697/2317",
+        "DESIGNATION": "Full Professor",
+        "BUILDING": "8B",
+        "OFFICE": "312",
+        "Email": "W.Elgarah@aui.ma"
+      },
+      {
+        "NAME": "EL KHACHIA, El Mehdi",
+        "EXT": "N/A",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "N/A",
+        "OFFICE": "N/A",
+        "Email": "E.Elkhachia@aui.ma"
+      },
+      {
+        "NAME": "FAKHAR, Ahlam",
+        "EXT": "2348",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "110",
+        "Email": "A.Fakhar@aui.ma"
+      },
+      {
+        "NAME": "GAMAR, Alae",
+        "EXT": "2479",
+        "DESIGNATION": "Lecturer and Internship Coordinator",
+        "BUILDING": "11",
+        "OFFICE": "113",
+        "Email": "A.Gamar@aui.ma"
+      },
+      {
+        "NAME": "HAMIDI ALAOUI, Abdelhamid",
+        "EXT": "2706",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8B",
+        "OFFICE": "219",
+        "Email": "A.HamidiAlaoui@aui.ma"
+      },
+      {
+        "NAME": "KASSAL, Hammad",
+        "EXT": "2363",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "11",
+        "OFFICE": "7",
+        "Email": "H.kassal@aui.ma"
+      },
+      {
+        "NAME": "HAMMOUD, Rhizlane",
+        "EXT": "2944",
+        "DESIGNATION": "Lecturer and Academic Advisor for Undergraduate Programs",
+        "BUILDING": "11",
+        "OFFICE": "104",
+        "Email": "R.Hammoud@aui.ma"
+      },
+      {
+        "NAME": "HASSAN, Hissam Kamal",
+        "EXT": "3506",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "212",
+        "Email": "HK.Hassan@aui.ma"
+      },
+      {
+        "NAME": "HASSI, Abderrahman",
+        "EXT": "234",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "10",
+        "OFFICE": "5",
+        "Email": "A.Hassi@aui.ma"
+      },
+      {
+        "NAME": "IKRAM, Muhammad",
+        "EXT": "2318",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "6",
+        "Email": "i.muhammad@aui.ma"
+      },
+      {
+        "NAME": "ILIPINAR, Gursel",
+        "EXT": "2361",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "107",
+        "Email": "G.Ilipinar@aui.ma"
+      },
+      {
+        "NAME": "JABBOURI, Imad",
+        "EXT": "2371",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "108",
+        "Email": "I.Jabbouri@aui.ma"
+      },
+      {
+        "NAME": "KASSAL, Hammad",
+        "EXT": "2363",
+        "DESIGNATION": "Part Time Faculty",
+        "BUILDING": "11",
+        "OFFICE": "7",
+        "Email": "H.Kassal@aui.ma"
+      },
+      {
+        "NAME": "KONOU, Comlanvi Martin",
+        "EXT": "2472",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "10",
+        "OFFICE": "11",
+        "Email": "C.Konou@aui.ma"
+      },
+      {
+        "NAME": "KOUBIDA, Sallem",
+        "EXT": "2360",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "11",
+        "OFFICE": "106",
+        "Email": "S.Koubida@aui.ma"
+      },
+      {
+        "NAME": "LEBDAOUI, Hind",
+        "EXT": "2320",
+        "DESIGNATION": "Assistant Professor/MBA Graduate Coordinator",
+        "BUILDING": "11",
+        "OFFICE": "109",
+        "Email": "H.Lebdaoui@aui.ma"
+      },
+      {
+        "NAME": "LEHNERT, Matthew Ryan",
+        "EXT": "2337",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "11",
+        "OFFICE": "113",
+        "Email": "M.Lehnert@aui.ma"
+      },
+      {
+        "NAME": "MACARTHUR, Deborah Bartlett",
+        "EXT": "2310",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "11",
+        "OFFICE": "6",
+        "Email": "D.Macarthur@aui.ma"
+      },
+      {
+        "NAME": "MARGHICH, Abdellatif",
+        "EXT": "2333",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "11",
+        "OFFICE": "104",
+        "Email": "A.Marghich@aui.ma"
+      },
+      {
+        "NAME": "NOUR, Mohammed Rida",
+        "EXT": "2478",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "4",
+        "OFFICE": "201",
+        "Email": "M.Nour@aui.ma"
+      },
+      {
+        "NAME": "ALIYU, Olayemi Abdullateef",
+        "EXT": "2321",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "11",
+        "OFFICE": "7",
+        "Email": "o.aliyu@aui.ma"
+      },
+      {
+        "NAME": "ONUR, Ozsoy",
+        "EXT": "3507",
+        "DESIGNATION": "Full Professor",
+        "BUILDING": "8B",
+        "OFFICE": "304",
+        "Email": "O.Ozsoy@aui.ma"
+      },
+      {
+        "NAME": "QUAISSE, Mohammed",
+        "EXT": "3506",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "212",
+        "Email": "M.Quaisse@aui.ma"
+      },
+      {
+        "NAME": "RIDA, Lahcen",
+        "EXT": "2313",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "11",
+        "OFFICE": "NA",
+        "Email": "N/A"
+      },
+      {
+        "NAME": "SATT, Harit",
+        "EXT": "2322",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "11",
+        "OFFICE": "111",
+        "Email": "H.Satt@aui.ma"
+      },
+      {
+        "NAME": "SLIMANE, Abdelali",
+        "EXT": "N/A",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "10",
+        "OFFICE": "11",
+        "Email": "A.slimane@aui.ma"
+      },
+      {
+        "NAME": "SEDDIK, Yasmine",
+        "EXT": "2379",
+        "DESIGNATION": "Experiential Learning and Student Engagement Associate",
+        "BUILDING": "11",
+        "OFFICE": "103",
+        "Email": "Y.Seddik@.aui.ma"
+      },
+      {
+        "NAME": "TAHRI, Anas",
+        "EXT": "2478",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "4",
+        "OFFICE": "201",
+        "Email": "A.Tahri@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "SCHOOL OF HUMANITIES AND SOCIAL SCIENCES",
+    "items": [
+      {
+        "NAME": "ACHIBAT, Karim",
+        "EXT": "2120",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "6",
+        "OFFICE": "2",
+        "Email": "K.Achibat@aui.ma"
+      },
+      {
+        "NAME": "MOHAMED, Fatma",
+        "EXT": "2710",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "6",
+        "OFFICE": "101",
+        "Email": "F.Mohamed@aui.ma"
+      },
+      {
+        "NAME": "AGNAOU, Abderrahim",
+        "EXT": "2462",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8",
+        "OFFICE": "108",
+        "Email": "A.Agnaou@aui.ma"
+      },
+      {
+        "NAME": "AMAKHMAKH, Naceur",
+        "EXT": "2475",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "4",
+        "OFFICE": "110",
+        "Email": "N.Amakhmakh@aui.ma"
+      },
+      {
+        "NAME": "AZERIAH, Ali",
+        "EXT": "2195",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8",
+        "OFFICE": "115",
+        "Email": "A.Azeriah@aui.ma"
+      },
+      {
+        "NAME": "BADA, Ahmed",
+        "EXT": "3513",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "208",
+        "Email": "A.bada@aui.ma"
+      },
+      {
+        "NAME": "BELFAKIR, Latifa",
+        "EXT": "3393",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "307",
+        "Email": "L.Belfakir@aui.ma"
+      },
+      {
+        "NAME": "BENDRIOUCH, Fatima-Zahra",
+        "EXT": "3393",
+        "DESIGNATION": "Part-time Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "307",
+        "Email": "Fa.Bendriouch@aui.ma"
+      },
+      {
+        "NAME": "BIGLIARDI, Stefano",
+        "EXT": "2343",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "6",
+        "OFFICE": "4",
+        "Email": "S.Bigliardi@aui.ma"
+      },
+      {
+        "NAME": "BORKOWSKI, Peter Stefan",
+        "EXT": "2067",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8",
+        "OFFICE": "103",
+        "Email": "P.Borkowski@aui.ma"
+      },
+      {
+        "NAME": "BORKOWSKI, Rossitsa Varadinova",
+        "EXT": "3396",
+        "DESIGNATION": "Lecturer/Honors Program Coordinator",
+        "BUILDING": "6",
+        "OFFICE": "101",
+        "Email": "R.Borkowski@aui.ma"
+      },
+      {
+        "NAME": "BOUANANI, Mostafa",
+        "EXT": "3504",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "307",
+        "Email": "Mo.Bouanani@aui.ma"
+      },
+      {
+        "NAME": "BOUDIHAJ, Aouatif",
+        "EXT": "2482",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "10",
+        "OFFICE": "1",
+        "Email": "A.Boudihaj@aui.ma"
+      },
+      {
+        "NAME": "BOULHRIR, Taoufik",
+        "EXT": "3700",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "207",
+        "Email": "T.Boulhrir@aui.ma"
+      },
+      {
+        "NAME": "BOUNAJMA, Mohammed",
+        "EXT": "2480",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "4",
+        "OFFICE": "110",
+        "Email": "M.Bounejma@aui.ma"
+      },
+      {
+        "NAME": "BOUYAHYA, Driss",
+        "EXT": "3503",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "209",
+        "Email": "D.Bouyahya@aui.ma"
+      },
+      {
+        "NAME": "CORREA II, Joey Luis",
+        "EXT": "3305",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "314",
+        "Email": "J.Correa@aui.ma"
+      },
+      {
+        "NAME": "CHEKAYRI,  Abdellah",
+        "EXT": "2448",
+        "DESIGNATION": "Full Professor",
+        "BUILDING": "8",
+        "OFFICE": "109",
+        "Email": "A.Chekayri@aui.ma"
+      },
+      {
+        "NAME": "CHRIFI, Allal",
+        "EXT": "2433",
+        "DESIGNATION": "Communication Equipment Center Supervisor",
+        "BUILDING": "8B",
+        "OFFICE": "110",
+        "Email": "AChrifi@aui.ma"
+      },
+      {
+        "NAME": "DAOUDI, Rachid",
+        "EXT": "2338",
+        "DESIGNATION": "Research Officer",
+        "BUILDING": "2",
+        "OFFICE": "207",
+        "Email": "R.Daoudi@aui.ma"
+      },
+      {
+        "NAME": "DAIF, Ibtissam",
+        "EXT": "2012",
+        "DESIGNATION": "Program Manager",
+        "BUILDING": "8",
+        "OFFICE": "12",
+        "Email": "I.Daif@aui.ma"
+      },
+      {
+        "NAME": "DARMAME, Khadija",
+        "EXT": "4921",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "10",
+        "OFFICE": "103",
+        "Email": "K.Darmame@aui.ma"
+      },
+      {
+        "NAME": "DRAGOJLOV, Vesna",
+        "EXT": "3151",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "107",
+        "Email": "V.Dragojlov@aui.ma"
+      },
+      {
+        "NAME": "EL ALAMI, Najia",
+        "EXT": "3166",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8",
+        "OFFICE": "102",
+        "Email": "N.Elalami@aui.ma"
+      },
+      {
+        "NAME": "EL AMRI, Mohamed",
+        "EXT": "2427",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "8",
+        "OFFICE": "11",
+        "Email": "M.Elamri@aui.ma"
+      },
+      {
+        "NAME": "EL KADOUSSI, Abdelmalek",
+        "EXT": "3393",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "307",
+        "Email": "A.elkadoussi@aui.ma"
+      },
+      {
+        "NAME": "EL KHROUFI, Abdelrhani",
+        "EXT": "3504",
+        "DESIGNATION": "Part-time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "307",
+        "Email": "A.Elkhroufi@aui.ma"
+      },
+      {
+        "NAME": "EL MORTAJI, Latifa",
+        "EXT": "2150",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "4",
+        "OFFICE": "11",
+        "Email": "L.Elmortaji@aui.ma"
+      },
+      {
+        "NAME": "ELLIOTT, Derek LLewellyn",
+        "EXT": "2474",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "6",
+        "OFFICE": "9",
+        "Email": "D.Elliott@aui.ma"
+      },
+      {
+        "NAME": "ENNAHID, Said",
+        "EXT": "2477",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8",
+        "OFFICE": "107",
+        "Email": "S.Ennahid@aui.ma"
+      },
+      {
+        "NAME": "FESTA, Monica Anne",
+        "EXT": "2930",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "10",
+        "OFFICE": "3",
+        "Email": "M.Festa@aui.ma"
+      },
+      {
+        "NAME": "GAJJAR, Krishna Jagdish",
+        "EXT": "2344",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "202",
+        "Email": "K.Gajjar@aui.ma"
+      },
+      {
+        "NAME": "GANSINGER, Martin Abdel Matin",
+        "EXT": "2465",
+        "DESIGNATION": "Adjunct Online Teaching",
+        "BUILDING": "8",
+        "OFFICE": "103",
+        "Email": "M.Gansinger@aui.ma"
+      },
+      {
+        "NAME": "GHECHI, Lahcen",
+        "EXT": "2457",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8",
+        "OFFICE": "8",
+        "Email": "L.Ghechi@aui.ma"
+      },
+      {
+        "NAME": "HAJJI, Abdelmajid",
+        "EXT": "3669",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "10",
+        "OFFICE": "6",
+        "Email": "A.Hajji@aui.ma"
+      },
+      {
+        "NAME": "HARBOUN, Claris",
+        "EXT": "3159",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "2",
+        "OFFICE": "HCC",
+        "Email": "C.Harbon@aui.ma"
+      },
+      {
+        "NAME": "HOUKI, Naziha",
+        "EXT": "2463",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "105",
+        "Email": "N.Houki@aui.ma"
+      },
+      {
+        "NAME": "KABEL, Ahmed",
+        "EXT": "2319",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "10",
+        "OFFICE": "108",
+        "Email": "A.Kabel@aui.ma"
+      },
+      {
+        "NAME": "KALPAKIAN, Jack Vahram",
+        "EXT": "2461",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "103",
+        "Email": "J.Kalpakian@aui.ma"
+      },
+      {
+        "NAME": "LAHLOU, Moncef",
+        "EXT": "2032",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "15",
+        "OFFICE": "102",
+        "Email": "M.Lahlou@aui.ma"
+      },
+      {
+        "NAME": "LOUNNAS, Djallil",
+        "EXT": "2441",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "10",
+        "OFFICE": "6",
+        "Email": "D.Lounnas@aui.ma"
+      },
+      {
+        "NAME": "LOUSTAU-WILLIAMS, Frances Danielle",
+        "EXT": "3701",
+        "DESIGNATION": "Assistant Professor/Adjunct Online Teaching",
+        "BUILDING": "8",
+        "OFFICE": "102",
+        "Email": "F.Williams@aui.ma"
+      },
+      {
+        "NAME": "LOVE, Paul Mitchell",
+        "EXT": "2464/2171",
+        "DESIGNATION": "Associate Professor/Med VI Library Director",
+        "BUILDING": "6",
+        "OFFICE": "9",
+        "Email": "P.Love@aui.ma"
+      },
+      {
+        "NAME": "MADERIOUS, Sara Jane",
+        "EXT": "3113",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "202",
+        "Email": "S.Maderious@aui.ma"
+      },
+      {
+        "NAME": "MAGHRAOUI, Sidi Driss",
+        "EXT": "2460",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "4",
+        "OFFICE": "10",
+        "Email": "D.Maghraoui@aui.ma"
+      },
+      {
+        "NAME": "MALKI, Abdellah",
+        "EXT": "3672",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8",
+        "OFFICE": "15",
+        "Email": "A.Malki@aui.ma"
+      },
+      {
+        "NAME": "MARBOUH, Hicham",
+        "EXT": "2999",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "10",
+        "OFFICE": "1",
+        "Email": "H.Marbouh@aui.ma"
+      },
+      {
+        "NAME": "MARJANE, Driss",
+        "EXT": "3393",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "307",
+        "Email": "D.Marjane@aui.ma"
+      },
+      {
+        "NAME": "MARZOUK,  Abdelkrim",
+        "EXT": "2425",
+        "DESIGNATION": "Dean/Associate Professor",
+        "BUILDING": "8",
+        "OFFICE": "10",
+        "Email": "A.Marzouk@aui.ma"
+      },
+      {
+        "NAME": "MC DANIEL, Stephen Dale",
+        "EXT": "2146",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "6",
+        "OFFICE": "105",
+        "Email": "S.McDaniel@aui.ma"
+      },
+      {
+        "NAME": "MESSARI, Nizar",
+        "DESIGNATION": "Associate Professor",
+        "Email": "N.Messari@aui.ma"
+      },
+      {
+        "NAME": "MIKE, Jeffrey John",
+        "EXT": "3502",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "207",
+        "Email": "J.Mike@aui.ma"
+      },
+      {
+        "NAME": "MOUBTASSIME, Mohamed",
+        "EXT": "3393",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "8B",
+        "OFFICE": "307",
+        "Email": "M.moubtassime@aui.ma"
+      },
+      {
+        "NAME": "MOUSTAGHFIR, Karim",
+        "EXT": "2143",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8",
+        "OFFICE": "105",
+        "Email": "K.Moustaghfir@aui.ma"
+      },
+      {
+        "NAME": "MRABET, Khalid",
+        "EXT": "2464",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "6",
+        "OFFICE": "9",
+        "Email": "K.Mrabet@aui.ma"
+      },
+      {
+        "NAME": "NEWMAN, Richard Thomas",
+        "EXT": "2426",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "7",
+        "OFFICE": "112",
+        "Email": "R.Newman@aui.ma"
+      },
+      {
+        "NAME": "OUMLIL, Kanza",
+        "EXT": "2473",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8",
+        "OFFICE": "110",
+        "Email": "K.Oumlil@aui.ma"
+      },
+      {
+        "NAME": "PARK, Woongbae",
+        "EXT": "2459",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "7",
+        "OFFICE": "112",
+        "Email": "W.Park@aui.ma"
+      },
+      {
+        "NAME": "POPOVA, Biliana Jordanova",
+        "EXT": "2468",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "10",
+        "OFFICE": "3",
+        "Email": "B.Popova@aui.ma"
+      },
+      {
+        "NAME": "ROBB, Taylor Cruz",
+        "EXT": "3501",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "314",
+        "Email": "T.Robb@aui.ma"
+      },
+      {
+        "NAME": "ROSS, Eric Stanley",
+        "EXT": "2481",
+        "DESIGNATION": "Full Professor",
+        "BUILDING": "10",
+        "OFFICE": "8",
+        "Email": "E.Ross@aui.ma"
+      },
+      {
+        "NAME": "SABER, Mohamed",
+        "EXT": "4047",
+        "DESIGNATION": "Administrative Clerk",
+        "BUILDING": "8",
+        "OFFICE": "NA",
+        "Email": "M.Saber@aui.ma"
+      },
+      {
+        "NAME": "SAHLI,  Meriem",
+        "EXT": "2470",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "10",
+        "OFFICE": "104",
+        "Email": "M.Sahli@aui.ma"
+      },
+      {
+        "NAME": "SANTOS,  Noelia Simone",
+        "EXT": "2698",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "6",
+        "OFFICE": "102",
+        "Email": "N.Santos@aui.ma"
+      },
+      {
+        "NAME": "SHOUP III, John Austin",
+        "EXT": "3170",
+        "DESIGNATION": "Part-Time Faculty",
+        "BUILDING": "10",
+        "OFFICE": "8",
+        "Email": "J.Shoup@aui.ma"
+      },
+      {
+        "NAME": "WERNDLI, Alexander Jett",
+        "EXT": "3509",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "208",
+        "Email": "A.Werndli@aui.ma"
+      },
+      {
+        "NAME": "YIM, Jeong-Ha",
+        "EXT": "3518",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8",
+        "OFFICE": "115",
+        "Email": "J.Yim@aui.ma"
+      },
+      {
+        "NAME": "VEYSSIERE, Aure Florence",
+        "EXT": "2034",
+        "DESIGNATION": "Assistant Professor/Counselor",
+        "BUILDING": "6",
+        "OFFICE": "108",
+        "Email": "A.Veyssiere@aui.ma"
+      },
+      {
+        "NAME": "ZVAN ELLIOTT, Katja",
+        "EXT": "2476",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "111",
+        "Email": "K.Zvan-Elliott@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "SCHOOL OF SCIENCE AND ENGINEERING",
+    "items": [
+      {
+        "NAME": "ABBOU, Fouad Mohammed",
+        "EXT": "2107",
+        "DESIGNATION": "Full-Professor",
+        "BUILDING": "6",
+        "OFFICE": "1",
+        "Email": "F.Abbou@aui.ma"
+      },
+      {
+        "NAME": "ABID, Mohamed Riduan",
+        "EXT": "2102",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "14",
+        "Email": "R.Abid@aui.ma"
+      },
+      {
+        "NAME": "AGHZAL, Mohamed",
+        "EXT": "3510",
+        "DESIGNATION": "Lab Instructor",
+        "BUILDING": "8B",
+        "OFFICE": "305",
+        "Email": "M.aghzal@aui.ma"
+      },
+      {
+        "NAME": "AMAR, Amine",
+        "EXT": "3514",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8B",
+        "OFFICE": "216",
+        "Email": "A.Amar@aui.ma"
+      },
+      {
+        "NAME": "AZZOUZ, Mohamed",
+        "EXT": "2301",
+        "DESIGNATION": "Full-Professor",
+        "BUILDING": "8B",
+        "OFFICE": "204",
+        "Email": "Mo.Azzouz@aui.ma"
+      },
+      {
+        "NAME": "ASSEM, Nasser",
+        "EXT": "2111",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "9",
+        "Email": "N.Assem@aui.ma"
+      },
+      {
+        "NAME": "BABA, Ilyas",
+        "EXT": "N/A",
+        "DESIGNATION": "Adjunct Faculty"
+      },
+      {
+        "NAME": "BENABBOU, Wijdane",
+        "EXT": "4004",
+        "DESIGNATION": "Lab Technician",
+        "BUILDING": "6",
+        "OFFICE": "7",
+        "Email": "W.benabbou@aui.ma"
+      },
+      {
+        "NAME": "BENTAMY, Anas",
+        "EXT": "2140",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "7",
+        "OFFICE": "109",
+        "Email": "A.Bentamy@aui.ma"
+      },
+      {
+        "NAME": "BENAMAR, Nabil",
+        "EXT": "2136",
+        "DESIGNATION": "Adjunct Associate Professor of Computer Science",
+        "BUILDING": "8B",
+        "OFFICE": "205",
+        "Email": "N.Benamar@aui.ma"
+      },
+      {
+        "NAME": "BERDAI, Mohamed",
+        "EXT": "N/A",
+        "DESIGNATION": "Adjunct Faculty",
+        "BUILDING": "NA",
+        "OFFICE": "NA",
+        "Email": "M.Berdai@aui.ma"
+      },
+      {
+        "NAME": "BOURHNANE, Safae",
+        "EXT": "3165",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "205",
+        "Email": "S.Bourhnane@aui.ma"
+      },
+      {
+        "NAME": "BOURI, Sara",
+        "EXT": "N/A",
+        "DESIGNATION": "Lab Instructor",
+        "BUILDING": "NA",
+        "OFFICE": "NA",
+        "Email": "S.Bouri@aui.ma"
+      },
+      {
+        "NAME": "BERRADA, Fouad",
+        "EXT": "2126",
+        "DESIGNATION": "Adjunct Faculty",
+        "BUILDING": "5",
+        "OFFICE": "9",
+        "Email": "F.Berrada@aui.ma"
+      },
+      {
+        "NAME": "BOULAKROUCH, Abderrahim",
+        "EXT": "3164",
+        "DESIGNATION": "Lab Technician",
+        "BUILDING": "7",
+        "OFFICE": "Physics Lab",
+        "Email": "A.Boulakrouch@aui.ma"
+      },
+      {
+        "NAME": "BOURJILA, Abdeslam",
+        "EXT": "4316",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "5",
+        "OFFICE": "Chemistry Lab",
+        "Email": "A.Bourjila@aui.ma"
+      },
+      {
+        "NAME": "CAVALLI-SFORZA, Violetta Laura",
+        "EXT": "2106",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "110",
+        "Email": "V.CavalliSforza@aui.ma"
+      },
+      {
+        "NAME": "CHAATIT, Fouad",
+        "EXT": "2109",
+        "DESIGNATION": "Full-Professor",
+        "BUILDING": "7",
+        "OFFICE": "8",
+        "Email": "F.Chaatit@aui.ma"
+      },
+      {
+        "NAME": "CHAKIRI, Houda",
+        "EXT": "3161",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "220",
+        "Email": "H.Chakiri@aui.ma"
+      },
+      {
+        "NAME": "CHRAIBI, Mhammed",
+        "EXT": "2185",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "7",
+        "OFFICE": "102",
+        "Email": "M.Chraibi@aui.ma"
+      },
+      {
+        "NAME": "CHTOUKI, Yousra",
+        "EXT": "2379",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "5",
+        "OFFICE": "102",
+        "Email": "Y.Chtouki@aui.ma"
+      },
+      {
+        "NAME": "DARHMAOUI, Hassane",
+        "EXT": "2141",
+        "DESIGNATION": "Full-Professor",
+        "BUILDING": "7",
+        "OFFICE": "16",
+        "Email": "H.Darhmaoui@aui.ma"
+      },
+      {
+        "NAME": "EL ASLI, Abdelghani",
+        "EXT": "2123",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "5",
+        "OFFICE": "4",
+        "Email": "A.Elasli@aui.ma"
+      },
+      {
+        "NAME": "EL AZHARI, Moulay El Hassan",
+        "EXT": "2372",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "222",
+        "Email": "M.ElAzhari@aui.ma"
+      },
+      {
+        "NAME": "EL BOUKILI, Abderrazzak",
+        "EXT": "3687",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8B",
+        "OFFICE": "310",
+        "Email": "A.Elboukili@aui.ma"
+      },
+      {
+        "NAME": "EL HAFDAOUI, Hamza",
+        "EXT": "3510",
+        "DESIGNATION": "Lab Instructor",
+        "BUILDING": "8B",
+        "OFFICE": "305",
+        "Email": "H.elhafdaoui@aui.ma"
+      },
+      {
+        "NAME": "EL HAJJAJI, Samir",
+        "EXT": "2330",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "5",
+        "OFFICE": "104",
+        "Email": "S.ElHajjaji@aui.ma"
+      },
+      {
+        "NAME": "EL MLAKI, Youssef",
+        "EXT": "2113",
+        "DESIGNATION": "Academic Program and Student Support Assistant",
+        "BUILDING": "5",
+        "OFFICE": "2",
+        "Email": "Y.ElMlaki@aui.ma"
+      },
+      {
+        "NAME": "FALAH, Bouchaib",
+        "EXT": "2194",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "6",
+        "OFFICE": "10",
+        "Email": "B.Falah@aui.ma"
+      },
+      {
+        "NAME": "HARROUD, Hamid",
+        "EXT": "2402",
+        "DESIGNATION": "Associate Professor/IT Director",
+        "BUILDING": "9",
+        "OFFICE": "210",
+        "Email": "H.Harroud@aui.ma"
+      },
+      {
+        "NAME": "HASKOURI, Salah",
+        "EXT": "2160",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "9",
+        "OFFICE": "106",
+        "Email": "S.Haskouri@aui.ma"
+      },
+      {
+        "NAME": "IRAQI HOUSSAINI, Omar",
+        "EXT": "2414",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "7",
+        "OFFICE": "104",
+        "Email": "O.Iraqi@aui.ma"
+      },
+      {
+        "NAME": "KALMOUN, El Mostafa",
+        "EXT": "2139",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "8B",
+        "OFFICE": "201",
+        "Email": "E.Kalmoun@aui.ma"
+      },
+      {
+        "NAME": "KETTANI, Driss",
+        "EXT": "2178",
+        "DESIGNATION": "Full-Professor",
+        "BUILDING": "9",
+        "OFFICE": "102",
+        "Email": "D.Kettani@aui.ma"
+      },
+      {
+        "NAME": "KETTANI, Houssain",
+        "EXT": "N/A",
+        "DESIGNATION": "Adjunct Faculty",
+        "BUILDING": "NA",
+        "OFFICE": "NA",
+        "Email": "Houssain.Kettani@aui.ma"
+      },
+      {
+        "NAME": "KHALDOUN, Asmae",
+        "EXT": "2154",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "113",
+        "Email": "A.Khaldoune@aui.ma"
+      },
+      {
+        "NAME": "KHALILI, Mohamed Hassan",
+        "EXT": "2300",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "216",
+        "Email": "M.Khalili@aui.ma"
+      },
+      {
+        "NAME": "KHALLAAYOUN, Ahmed",
+        "EXT": "2196",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "102",
+        "Email": "A.Khallaayoun@aui.ma"
+      },
+      {
+        "NAME": "KHASANOVA, Alina",
+        "EXT": "2040",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "220",
+        "Email": "A.Khasanova@aui.ma"
+      },
+      {
+        "NAME": "KISSANI, Ilham",
+        "EXT": "2122",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "7",
+        "OFFICE": "1",
+        "Email": "I.Kissani@aui.ma"
+      },
+      {
+        "NAME": "LAROUSSI, Ilias",
+        "EXT": "3510",
+        "DESIGNATION": "Adjunct Instructor",
+        "BUILDING": "8B",
+        "OFFICE": "305",
+        "Email": "Il.Laroussi@aui.ma"
+      },
+      {
+        "NAME": "LATACHI, Ibtissam",
+        "EXT": "3165",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "205",
+        "Email": "I.Latachi@aui.ma"
+      },
+      {
+        "NAME": "LAAYOUNI, Lahcen",
+        "EXT": "2112",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "5",
+        "Email": "L.Laayouni@aui.ma"
+      },
+      {
+        "NAME": "LHOU, Hassan",
+        "EXT": "3515",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "210",
+        "Email": "H.Lhou@aui.ma"
+      },
+      {
+        "NAME": "LGHOUL, Rachid",
+        "EXT": "4006",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "9",
+        "OFFICE": "106",
+        "Email": "R.Lghoul@aui.ma"
+      },
+      {
+        "NAME": "LIMAMI, Houssam",
+        "EXT": "2114",
+        "DESIGNATION": "Adjunct Lecturer of Engineering",
+        "BUILDING": "NA",
+        "OFFICE": "NA",
+        "Email": "H.Limami@aui.ma"
+      },
+      {
+        "NAME": "LOTFI, Jawad",
+        "EXT": "3165",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "8B",
+        "OFFICE": "205",
+        "Email": "J.lotfi@aui.ma"
+      },
+      {
+        "NAME": "LOUDIYI, Khalid",
+        "EXT": "2108",
+        "DESIGNATION": "Adjunct Faculty",
+        "BUILDING": "7",
+        "OFFICE": "8",
+        "Email": "K.Loudiyi@aui.ma"
+      },
+      {
+        "NAME": "MEKRAMI, Abderrahim",
+        "EXT": "N/A",
+        "DESIGNATION": "Adjunct Teaching Assistant",
+        "BUILDING": "N/A",
+        "OFFICE": "N/A",
+        "Email": "A.Mekrami@aui.ma"
+      },
+      {
+        "NAME": "MOURHIR, Asmaa",
+        "EXT": "2144",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "7",
+        "OFFICE": "104",
+        "Email": "A.Mourhir@aui.ma"
+      },
+      {
+        "NAME": "OU BAKALLA, Rachida",
+        "EXT": "2188",
+        "DESIGNATION": "Lab Technician in the Food Control Unit",
+        "BUILDING": "9",
+        "OFFICE": "107",
+        "Email": "R.Oubakalla@aui.ma"
+      },
+      {
+        "NAME": "OUARDAOUI, Abdelkrim",
+        "EXT": "2151",
+        "DESIGNATION": "Full-Professor",
+        "BUILDING": "6",
+        "OFFICE": "7",
+        "Email": "A.Ouardaoui@aui.ma"
+      },
+      {
+        "NAME": "RACHIDI, Tajjeeddine",
+        "EXT": "2115",
+        "DESIGNATION": "Dean/Full-Professor",
+        "BUILDING": "5",
+        "OFFICE": "7",
+        "Email": "T.Rachidi@aui.ma"
+      },
+      {
+        "NAME": "RHIATI, Nabil",
+        "EXT": "2127",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "5",
+        "OFFICE": "101",
+        "Email": "N.Rhiati@aui.ma"
+      },
+      {
+        "NAME": "SAAD, Bouchra",
+        "EXT": "2114",
+        "DESIGNATION": "Assistant to the Dean of SSE",
+        "BUILDING": "5",
+        "OFFICE": "8",
+        "Email": "B.Saad@aui.ma"
+      },
+      {
+        "NAME": "SALIH ALJ, Yassine",
+        "EXT": "2101",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "105",
+        "Email": "Y.SalihAlj@aui.ma"
+      },
+      {
+        "NAME": "SAMADI, Sedki",
+        "EXT": "2179",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "5",
+        "OFFICE": "102",
+        "Email": "S.Samadi@aui.ma"
+      },
+      {
+        "NAME": "SENDIDE, Khalid",
+        "EXT": "2105",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "5",
+        "OFFICE": "1",
+        "Email": "K.Sendide@aui.ma"
+      },
+      {
+        "NAME": "SHEIKH, Naeem Nisar",
+        "EXT": "3165",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "6",
+        "OFFICE": "102",
+        "Email": "N.Sheikh@aui.ma"
+      },
+      {
+        "NAME": "SMITH, Kevin Scott",
+        "EXT": "3182",
+        "DESIGNATION": "Associate Professor / AVPAA",
+        "BUILDING": "7",
+        "OFFICE": "11",
+        "Email": "K.Smith@aui.ma"
+      },
+      {
+        "NAME": "TALEI, Hanaa",
+        "EXT": "2156",
+        "DESIGNATION": "Lecturer",
+        "BUILDING": "5",
+        "OFFICE": "101",
+        "Email": "H.Talei@aui.ma"
+      },
+      {
+        "NAME": "TENGHIRI, Lhoussaine",
+        "EXT": "2121",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "221",
+        "Email": "L.Tenghiri@aui.ma"
+      },
+      {
+        "NAME": "VAN LIERDE, Véronique Mireille Marie",
+        "EXT": "2447",
+        "DESIGNATION": "Associate Professor",
+        "BUILDING": "7",
+        "OFFICE": "108",
+        "Email": "V.Lierde@aui.ma"
+      },
+      {
+        "NAME": "ZINE, Rabie",
+        "EXT": "2093",
+        "DESIGNATION": "Assistant Professor",
+        "BUILDING": "8B",
+        "OFFICE": "221",
+        "Email": "R.Zine@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "EXECUTIVE EDUCATION CENTER CASABLANCA",
+    "items": [
+      {
+        "NAME": "AIT CHEIKH, Lahcen",
+        "EXT": "3600",
+        "DESIGNATION": "Building Agent",
+        "BUILDING": "Casa Technopark",
+        "OFFICE": "NA",
+        "Email": "L.Aitcheikh@aui.ma"
+      },
+      {
+        "NAME": "EL MOUSTAQUIM, Zakia",
+        "EXT": "3600",
+        "DESIGNATION": "EEC Coordinator",
+        "BUILDING": "Casa Technopark",
+        "OFFICE": "NA",
+        "Email": "Z.ElMoustaquim@aui.ma"
+      },
+      {
+        "NAME": "NEJMEDDINE, Ahmed",
+        "EXT": "3600",
+        "DESIGNATION": "EEC Director",
+        "BUILDING": "Casa Technopark",
+        "OFFICE": "NA",
+        "Email": "A.nejmeddine@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "EXECUTIVE EDUCATION CENTER IFRANE",
+    "items": [
+      {
+        "NAME": "EL BAAJ, Khadija",
+        "EXT": "2304",
+        "DESIGNATION": "EEC Administrative Assistant",
+        "BUILDING": "ACC",
+        "OFFICE": "Off-Campus",
+        "Email": "K.Elbaaj@aui.ma"
+      },
+      {
+        "NAME": "EL HALOUANI, Driss",
+        "EXT": "3153",
+        "DESIGNATION": "EEC Project Assistant",
+        "BUILDING": "ACC",
+        "OFFICE": "Off-Campus",
+        "Email": "D.Elhalouani@aui.ma"
+      },
+      {
+        "NAME": "HADANA, Mounia",
+        "EXT": "3313",
+        "DESIGNATION": "EEC Project Assistant",
+        "BUILDING": "ACC",
+        "OFFICE": "Off-Campus",
+        "Email": "M.Hadana@aui.ma"
+      },
+      {
+        "NAME": "MANDINE, Jihad",
+        "EXT": "3395",
+        "DESIGNATION": "EEC Coordinator",
+        "BUILDING": "ACC",
+        "OFFICE": "Off-Campus",
+        "Email": "J.Mandine@aui.ma"
+      },
+      {
+        "NAME": "MARZOUK, Abdelkrim",
+        "EXT": "2440",
+        "DESIGNATION": "EEC Director/Dean/Associate Professor",
+        "BUILDING": "ACC",
+        "OFFICE": "Off-Campus",
+        "Email": "A.Marzouk@aui.ma"
+      },
+      {
+        "NAME": "OUABDELKRIM, Moha",
+        "EXT": "2305",
+        "DESIGNATION": "EEC Project Assistant",
+        "BUILDING": "ACC",
+        "OFFICE": "Off-Campus",
+        "Email": "M.Ouabdelkrim@aui.ma"
+      },
+      {
+        "NAME": "OUARAB, Soukaina",
+        "EXT": "2351",
+        "DESIGNATION": "Manager of Communication & Marketing",
+        "BUILDING": "ACC",
+        "OFFICE": "Off-Campus",
+        "Email": "S.Ouarab@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "CENTER  FOR LEARNING EXCELLENCE",
+    "items": [
+      {
+        "NAME": "AIJOU, Soukaina",
+        "EXT": "2373",
+        "DESIGNATION": "CLE  Junior Coordinator",
+        "BUILDING": "7",
+        "OFFICE": "115",
+        "Email": "S.Aijou@aui.ma"
+      },
+      {
+        "NAME": "CHRAIBI, Mhammed",
+        "EXT": "3004",
+        "DESIGNATION": "CLE Coordinator/Assistant Professor",
+        "BUILDING": "7",
+        "OFFICE": "102",
+        "Email": "M.Chraibi@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "FIRST-YEAR EXPERIENCE PROGRAM",
+    "items": [
+      {
+        "NAME": "BOUGAMZA, Omar",
+        "EXT": "2444",
+        "DESIGNATION": "First Year Experience Manager",
+        "BUILDING": "7",
+        "OFFICE": "114",
+        "Email": "O.Bougamza@aui.ma"
+      },
+      {
+        "NAME": "EL BOUZAGAOUI, Adel",
+        "EXT": "2073",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "7",
+        "OFFICE": "114",
+        "Email": "A.Elbouzagaoui@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "CENTER  FOR LEARNING TECHNOLOGIES",
+    "items": [
+      {
+        "NAME": "DARHMAOUI,  Hassane",
+        "EXT": "2141",
+        "DESIGNATION": "CLT Coordinator/Full Professor",
+        "BUILDING": "7",
+        "OFFICE": "16",
+        "Email": "H.Darhmaoui@aui.ma"
+      },
+      {
+        "NAME": "EL HAMDI,  Abdelhadi",
+        "EXT": "2878",
+        "DESIGNATION": "Education Technology Assistant",
+        "BUILDING": "4",
+        "OFFICE": "2nd floor",
+        "Email": "A.Elhamdi@aui.ma"
+      },
+      {
+        "NAME": "IDRISSI, Ali",
+        "EXT": "3146",
+        "DESIGNATION": "Instructional Designer",
+        "BUILDING": "4",
+        "OFFICE": "2nd floor",
+        "Email": "Ali.Idrissi@aui.ma"
+      },
+      {
+        "NAME": "LAHMINE, Soufiane",
+        "EXT": "3298",
+        "DESIGNATION": "Instructional Design Engineer",
+        "BUILDING": "4",
+        "OFFICE": "2nd floor",
+        "Email": "S.Lahmine@aui.ma"
+      }
+    ]
+  },
+  {
+    "category": "AL AKHAWAYN  SCHOOL OF IFRANE",
+    "items": [
+      {
+        "NAME": "AAKOUK, Mohamed",
+        "EXT": "2198",
+        "DESIGNATION": "IT Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "M.Aakouk@aui.ma"
+      },
+      {
+        "NAME": "ACHAKIF, Hanan",
+        "EXT": "2198",
+        "DESIGNATION": "Kindergarten Teaching Assistant",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "H.Achakif@aui.ma"
+      },
+      {
+        "NAME": "AGOUDIR, Loubna",
+        "EXT": "2198",
+        "DESIGNATION": "Arabic Primary and Pre School Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "L.Agoudir@aui.ma"
+      },
+      {
+        "NAME": "ARAGOSA, Amina",
+        "EXT": "2198",
+        "DESIGNATION": "Science Secondary Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "A.Aragosa@aui.ma"
+      },
+      {
+        "NAME": "AARAB, Mouna",
+        "EXT": "4071",
+        "DESIGNATION": "Teacher Assistant",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "M.Arrab@aui.ma"
+      },
+      {
+        "NAME": "BOURIABA, Sara",
+        "EXT": "2198",
+        "DESIGNATION": "5th Grade Homeroom Teacher / MS Science Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "S.Bouriaba@aui.ma"
+      },
+      {
+        "NAME": "BOUSELLAMA, Hanane",
+        "EXT": "2349",
+        "DESIGNATION": "Administrative Assistant",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "H.Bousellama@aui.ma"
+      },
+      {
+        "NAME": "BOUTALEB-JOUTEI, Omar",
+        "EXT": "2703",
+        "DESIGNATION": "PE Teacher/Athletic Coordinator",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "o.boutaleb@aui.ma"
+      },
+      {
+        "NAME": "BOUDYAF, Fouzia",
+        "EXT": "2198",
+        "DESIGNATION": "Kindergarten Homeroom Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "F.Boudyaf@aui.ma"
+      },
+      {
+        "NAME": "BOUGRINE, Mohamed Ali",
+        "EXT": "2198",
+        "DESIGNATION": "Physical Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "a.bougrine@aui.ma"
+      },
+      {
+        "NAME": "CABRERA, Lina Carla",
+        "EXT": "2198",
+        "DESIGNATION": "Art Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "L.Cabreara@aui.ma"
+      },
+      {
+        "NAME": "CHARQI, Mostafa",
+        "EXT": "2353",
+        "DESIGNATION": "ASI Clerk",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "M.Charqi@aui.ma"
+      },
+      {
+        "NAME": "DARAF, Samira",
+        "EXT": "2198",
+        "DESIGNATION": "Special Needs Assistant",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "S.Daraf@aui.ma"
+      },
+      {
+        "NAME": "DKHISSI, Rachida",
+        "EXT": "4071",
+        "DESIGNATION": "Assistante au jardin d'enfants",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "R.Dkhissi@aui.ma"
+      },
+      {
+        "NAME": "DOUIRI, Bassma",
+        "EXT": "2198",
+        "DESIGNATION": "Teacher Assistant",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "B.Douiri@aui.ma"
+      },
+      {
+        "NAME": "EDDOUKS, Simona Isabel Abigail",
+        "EXT": "2703",
+        "DESIGNATION": "Music Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "I.Eddouks@aui.ma"
+      },
+      {
+        "NAME": "EL HADRI, Atika",
+        "EXT": "2198",
+        "DESIGNATION": "Arabic Elementary Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "A.Elhadri@aui.ma"
+      },
+      {
+        "NAME": "EL HILALI, Hiam",
+        "EXT": "2198",
+        "DESIGNATION": "Social Studies Secondary Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "H.Elhilali@aui.ma"
+      },
+      {
+        "NAME": "ENNACIRI, Soumia",
+        "EXT": "2198",
+        "DESIGNATION": "MS / HS Arabic Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "S.Ennaciri@aui.ma"
+      },
+      {
+        "NAME": "GARAOUY, Othmane",
+        "EXT": "2198",
+        "DESIGNATION": "4th Grade Homeroom Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "O.Garaouy@aui.ma"
+      },
+      {
+        "NAME": "HAMDANI, Karima",
+        "EXT": "2198",
+        "DESIGNATION": "Arabic Teaching Assistant",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "K.Hamdani@aui.ma"
+      },
+      {
+        "NAME": "HOUMAID, Imad",
+        "EXT": "2198",
+        "DESIGNATION": "Math & Science Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "I.Houmaid@aui.ma"
+      },
+      {
+        "NAME": "JAFGHALI, Sara",
+        "EXT": "2198",
+        "DESIGNATION": "ASI Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "S.Jafghali@aui.ma"
+      },
+      {
+        "NAME": "JALILI, Kawtar",
+        "EXT": "2198",
+        "DESIGNATION": "Grade 3 Class Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "K.Jalili@aui.ma"
+      },
+      {
+        "NAME": "JONES, La Tonya Mariana",
+        "EXT": "2198",
+        "DESIGNATION": "Nursery Pre-Kindergarten Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "La.Jones@aui.ma"
+      },
+      {
+        "NAME": "KHADER, Nael M. I.",
+        "EXT": "2198",
+        "DESIGNATION": "General Support Highschool Teacher/Arabic Highschool Support\nTeacher/Substitution Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "Na.Khader@aui.ma"
+      },
+      {
+        "NAME": "KONCZ, Amie Lanita",
+        "EXT": "2198",
+        "DESIGNATION": "Part-time French Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "A.Koncz@aui.ma"
+      },
+      {
+        "NAME": "LAHRICHI, Anas",
+        "EXT": "2198",
+        "DESIGNATION": "MS/HS Math & Science Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "A.Lahrichi@aui.ma"
+      },
+      {
+        "NAME": "LEHNERT, Katherine Lynn",
+        "EXT": "2198",
+        "DESIGNATION": "4 Years Olds Class Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "K.Lehnert@aui.ma"
+      },
+      {
+        "NAME": "MCHICH, Siham",
+        "EXT": "2198",
+        "DESIGNATION": "Teacher Assistant",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "S.mchich@aui.ma"
+      },
+      {
+        "NAME": "NEMILI, Imad",
+        "EXT": "2198",
+        "DESIGNATION": "Grade one Homeroom Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "I.nemili@aui.ma"
+      },
+      {
+        "NAME": "PALMER, Heather Dina",
+        "EXT": "2198",
+        "DESIGNATION": "Elementary Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "H.Palmer@aui.ma"
+      },
+      {
+        "NAME": "RHIM, Meryem",
+        "EXT": "2198",
+        "DESIGNATION": "Kindergarten Grade Teacher in the Elementary School",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "M.Rhim@aui.ma"
+      },
+      {
+        "NAME": "RAISS, Sara",
+        "EXT": "2198",
+        "DESIGNATION": "Part-time French Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "S.Rais@aui.ma"
+      },
+      {
+        "NAME": "RAYMUNDO HERNANDEZ, Miguel Rene",
+        "EXT": "2198",
+        "DESIGNATION": "Special Needs Teacher/Coordinator at the    Al Akhawayn School\nof Ifrane",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "M.Raymundo@aui.ma"
+      },
+      {
+        "NAME": "ROSS, Abigail Rebecca",
+        "EXT": "2198",
+        "DESIGNATION": "Grade 2 Class Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "E.Abigail@aui.ma"
+      },
+      {
+        "NAME": "SADIQ, Touria",
+        "EXT": "2198",
+        "DESIGNATION": "ASI Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "t.sadiq@aui.ma"
+      },
+      {
+        "NAME": "SALIM, Abdelali",
+        "EXT": "2700",
+        "DESIGNATION": "IT Coordinator",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "A.Salim@aui.ma"
+      },
+      {
+        "NAME": "SHILLINGSBURG, Anne Carol",
+        "EXT": "2198",
+        "DESIGNATION": "Secondary English Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "A.Shillingsburg@aui.ma"
+      },
+      {
+        "NAME": "STREM, Allison Leigh",
+        "EXT": "2198",
+        "DESIGNATION": "Middle School Social Studies/English Language Arts Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "A.Strem@aui.ma"
+      },
+      {
+        "NAME": "TENACE, Madalyn Isabella",
+        "EXT": "2198",
+        "DESIGNATION": "ELA Middle School/Speech & Debate/AP English Literature &\nComposition Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "M.Tenace@aui.ma"
+      },
+      {
+        "NAME": "TENNICH, Mustapha",
+        "EXT": "2198",
+        "DESIGNATION": "Part-time French Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "M.Tennich@aui.ma"
+      },
+      {
+        "NAME": "TESSIER, Carolane",
+        "EXT": "2198",
+        "DESIGNATION": "Elementary French Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "C.Tessier@aui.ma"
+      },
+      {
+        "NAME": "TRENNOU, Hanae",
+        "EXT": "2198",
+        "DESIGNATION": "Secondary French Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "H.Trenou@aui.ma"
+      },
+      {
+        "NAME": "TREVATHAN, Stephen Davis",
+        "EXT": "2199",
+        "DESIGNATION": "Director",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "S.Trevathan@aui.ma"
+      },
+      {
+        "NAME": "ZEDIRH,  Fatima",
+        "EXT": "2198",
+        "DESIGNATION": "Part-time ASI Teacher",
+        "BUILDING": "Off campus",
+        "OFFICE": "NA",
+        "Email": "f.fassifehri@aui.ma"
+      }
+    ]
+  }
+]
