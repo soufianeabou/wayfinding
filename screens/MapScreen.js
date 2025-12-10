@@ -65,28 +65,51 @@ export default function MapScreen() {
 
   const displayedMarkers = useMemo(() => {
     const markers = [];
-
-    if (selectedOrigin) markers.push(selectedOrigin);
-    if (selectedDestination) markers.push(selectedDestination);
-
-    if (selectedProfessor && selectedProfessor.building) {
-      markers.push(selectedProfessor.building);
-    }
-
-    if (selectedBuilding) {
-      markers.push(selectedBuilding);
-    }
-
-    const uniqueMarkers = [];
     const ids = new Set();
-    for (const m of markers) {
-      if (!ids.has(m.id)) {
-        ids.add(m.id);
-        uniqueMarkers.push(m);
-      }
+
+    // Always show building 4 (the hub)
+    const building4 = BUILDINGS.find((b) => b.id === "building_4");
+    if (building4) {
+      markers.push(building4);
+      ids.add(building4.id);
     }
 
-    return uniqueMarkers;
+    // Show all buildings that have routes from building 4
+    const routeBuildingIds = Object.keys(ROUTES_FROM_B4);
+    routeBuildingIds.forEach((buildingId) => {
+      // Find the building in BUILDINGS array
+      const building = BUILDINGS.find((b) => b.id === buildingId);
+      if (building && !ids.has(building.id)) {
+        markers.push(building);
+        ids.add(building.id);
+      }
+    });
+
+    // Add selected origin if not already included
+    if (selectedOrigin && !ids.has(selectedOrigin.id)) {
+      markers.push(selectedOrigin);
+      ids.add(selectedOrigin.id);
+    }
+
+    // Add selected destination if not already included
+    if (selectedDestination && !ids.has(selectedDestination.id)) {
+      markers.push(selectedDestination);
+      ids.add(selectedDestination.id);
+    }
+
+    // Add professor's building if not already included
+    if (selectedProfessor && selectedProfessor.building && !ids.has(selectedProfessor.building.id)) {
+      markers.push(selectedProfessor.building);
+      ids.add(selectedProfessor.building.id);
+    }
+
+    // Add selected building if not already included
+    if (selectedBuilding && !ids.has(selectedBuilding.id)) {
+      markers.push(selectedBuilding);
+      ids.add(selectedBuilding.id);
+    }
+
+    return markers;
   }, [
     selectedOrigin,
     selectedDestination,
@@ -215,7 +238,8 @@ export default function MapScreen() {
 
     OFFICES_DATA.forEach((category) => {
       category.items.forEach((item) => {
-        if (item.BUILDING === buildingNumber) {
+        // Compare as strings to ensure type matching
+        if (String(item.BUILDING) === String(buildingNumber)) {
           if (!officesByCategory[category.category]) {
             officesByCategory[category.category] = [];
           }
@@ -580,6 +604,9 @@ export default function MapScreen() {
           {displayedMarkers.map((building) => {
             const isOrigin =
               selectedOrigin && building.id === selectedOrigin.id;
+            const isDestination =
+              selectedDestination && building.id === selectedDestination.id;
+            const isRoutingMarker = isOrigin || isDestination;
 
             return (
               <Marker
@@ -593,21 +620,63 @@ export default function MapScreen() {
                 centerOffset={{ x: 0, y: 0 }}
                 onPress={() => handleMarkerPress(building)}
               >
-                <View
-                  style={{
-                    width: isOrigin ? 26 : 30,
-                    height: isOrigin ? 26 : 30,
-                    backgroundColor: isOrigin ? "#60a5fa" : "#2563eb",
-                    borderRadius: isOrigin ? 13 : 15,
-                    borderWidth: 3,
-                    borderColor: "#fff",
-                    shadowColor: "#000",
-                    shadowOffset: { width: 0, height: 2 },
-                    shadowOpacity: 0.3,
-                    shadowRadius: 3,
-                    elevation: 6,
-                  }}
-                />
+                {isRoutingMarker ? (
+                  <View
+                    style={{
+                      width: isOrigin ? 26 : 30,
+                      height: isOrigin ? 26 : 30,
+                      backgroundColor: isOrigin ? "#60a5fa" : "#2563eb",
+                      borderRadius: isOrigin ? 13 : 15,
+                      borderWidth: 3,
+                      borderColor: "#fff",
+                      shadowColor: "#000",
+                      shadowOffset: { width: 0, height: 2 },
+                      shadowOpacity: 0.3,
+                      shadowRadius: 3,
+                      elevation: 6,
+                    }}
+                  />
+                ) : (
+                  <View
+                    style={{
+                      alignItems: "center",
+                      justifyContent: "center",
+                    }}
+                  >
+                    <View
+                      style={{
+                        width: 32,
+                        height: 32,
+                        backgroundColor: "#fff",
+                        borderRadius: 16,
+                        borderWidth: 2,
+                        borderColor: "#2563eb",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        shadowColor: "#000",
+                        shadowOffset: { width: 0, height: 2 },
+                        shadowOpacity: 0.3,
+                        shadowRadius: 3,
+                        elevation: 6,
+                      }}
+                    >
+                      <Text style={{ fontSize: 18 }}>🏢</Text>
+                    </View>
+                    <View
+                      style={{
+                        width: 0,
+                        height: 0,
+                        borderLeftWidth: 6,
+                        borderRightWidth: 6,
+                        borderTopWidth: 8,
+                        borderLeftColor: "transparent",
+                        borderRightColor: "transparent",
+                        borderTopColor: "#2563eb",
+                        marginTop: -2,
+                      }}
+                    />
+                  </View>
+                )}
               </Marker>
             );
           })}
@@ -926,79 +995,69 @@ export default function MapScreen() {
                   contentContainerStyle={styles.officesListContent}
                   showsVerticalScrollIndicator={false}
                   renderItem={({ item }) => {
-                    const isSelected =
-                      (activePicker === "origin" &&
-                        selectedOrigin?.id === item.id) ||
-                      (activePicker === "destination" &&
-                        selectedDestination?.id === item.id);
-
-                    const isDisabled = item.isDisabled;
+                    const [category, offices] = item;
 
                     return (
-                      <TouchableOpacity
-                        style={[
-                          styles.sheetItem,
-                          isSelected && styles.sheetItemSelected,
-                          isDisabled && styles.sheetItemDisabled,
-                        ]}
-                        onPress={() => !isDisabled && selectBuilding(item)}
-                        activeOpacity={isDisabled ? 1 : 0.7}
-                        disabled={isDisabled}
-                      >
-                        <View style={styles.sheetItemContent}>
-                          <View
-                            style={[
-                              styles.itemIcon,
-                              {
-                                backgroundColor: isDisabled
-                                  ? "#e0e0e0"
-                                  : isSelected
-                                  ? AUI_COLORS.primaryGreen
-                                  : "#f5f5f5",
-                              },
-                            ]}
-                          >
-                            <Text style={{ fontSize: 22 }}>
-                              {item.isHub ? "Dashboard" : "Building"}
-                            </Text>
-                          </View>
-
-                          <Text
-                            style={[
-                              styles.sheetItemText,
-                              isSelected && {
-                                color: AUI_COLORS.primaryGreen,
-                                fontWeight: "700",
-                              },
-                              isDisabled && {
-                                color: "#aaa",
-                                fontStyle: "italic",
-                              },
-                            ]}
-                            numberOfLines={2}
-                          >
-                            {item.name}
+                      <View style={styles.categorySection}>
+                        <View style={styles.categoryHeader}>
+                          <Text style={styles.categoryTitle}>{category}</Text>
+                          <Text style={styles.categoryCount}>
+                            {offices.length}
                           </Text>
                         </View>
+                        {offices.map((office, index) => (
+                          <View key={index} style={styles.officeCard}>
+                            <View style={styles.officeCardHeader}>
+                              <View style={styles.officeIcon}>
+                                <Text style={styles.officeIconText}>👤</Text>
+                              </View>
+                              <View style={styles.officeInfo}>
+                                <Text style={styles.officeName}>
+                                  {office.NAME}
+                                </Text>
+                                {office.DESIGNATION && (
+                                  <Text style={styles.officeDesignation}>
+                                    {office.DESIGNATION}
+                                  </Text>
+                                )}
+                              </View>
+                            </View>
 
-                        {isSelected && !isDisabled && (
-                          <Text style={{ fontSize: 20, marginRight: 8 }}>
-                            Checkmark
-                          </Text>
-                        )}
-                        {isDisabled && (
-                          <Text
-                            style={{
-                              color: "#999",
-                              fontSize: 13,
-                              fontStyle: "italic",
-                              marginRight: 8,
-                            }}
-                          >
-                            Coming soon
-                          </Text>
-                        )}
-                      </TouchableOpacity>
+                            <View style={styles.officeDetails}>
+                              {office.OFFICE && (
+                                <View style={styles.officeDetailRow}>
+                                  <Text style={styles.officeDetailLabel}>
+                                    🚪 Office:
+                                  </Text>
+                                  <Text style={styles.officeDetailValue}>
+                                    {office.OFFICE}
+                                  </Text>
+                                </View>
+                              )}
+                              {office.EXT && (
+                                <View style={styles.officeDetailRow}>
+                                  <Text style={styles.officeDetailLabel}>
+                                    📞 Ext:
+                                  </Text>
+                                  <Text style={styles.officeDetailValue}>
+                                    {office.EXT}
+                                  </Text>
+                                </View>
+                              )}
+                              {office.Email && (
+                                <View style={styles.officeDetailRow}>
+                                  <Text style={styles.officeDetailLabel}>
+                                    ✉️ Email:
+                                  </Text>
+                                  <Text style={styles.officeDetailValue}>
+                                    {office.Email}
+                                  </Text>
+                                </View>
+                              )}
+                            </View>
+                          </View>
+                        ))}
+                      </View>
                     );
                   }}
                 />
