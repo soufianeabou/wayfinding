@@ -1,5 +1,4 @@
 import React, { useState, useRef, useEffect, useMemo } from "react";
-import { getRouteCoordinates } from "../utils/dijkstra";
 import {
   StyleSheet,
   View,
@@ -12,54 +11,89 @@ import {
   TextInput,
   KeyboardAvoidingView,
   Platform,
+  Keyboard,
 } from "react-native";
 import {
   SafeAreaView,
   useSafeAreaInsets,
 } from "react-native-safe-area-context";
 import { useNavigation } from "@react-navigation/native";
-import MapView, { Marker, Polyline, UrlTile } from "react-native-maps";
+import MapView, { Marker, Polyline } from "react-native-maps";
 import { AUI_COLORS } from "../constants/colors";
 import { BUILDINGS } from "../constants/buildings";
 import ChevronDownIcon from "../components/ChevronDownIcon";
 import BackArrowIcon from "../components/BackArrowIcon";
 import OFFICES_DATA from "../constants/offices.json";
+import ROUTES_FROM_B4 from "../constants/routesFromBuilding4.json";
 
 const { height: SCREEN_HEIGHT, width: SCREEN_WIDTH } = Dimensions.get("window");
-const PICKER_HEIGHT = SCREEN_HEIGHT * 0.75; // 75% of screen
+const PICKER_HEIGHT = SCREEN_HEIGHT * 0.75;
 
 export default function MapScreen() {
   const navigation = useNavigation();
   const insets = useSafeAreaInsets();
   const mapRef = useRef(null);
 
-  const TOP_BANNER_HEIGHT = insets.top + 72; // approximate banner + pickers height
+  const TOP_BANNER_HEIGHT = insets.top + 72;
 
   const [selectedOrigin, setSelectedOrigin] = useState(null);
   const [selectedDestination, setSelectedDestination] = useState(null);
   const [searchText, setSearchText] = useState("");
-  const [activePicker, setActivePicker] = useState(null); // "origin" | "destination" | null
+  const [activePicker, setActivePicker] = useState(null);
   const [selectedBuilding, setSelectedBuilding] = useState(null);
   const [showOfficesModal, setShowOfficesModal] = useState(false);
   const [professorSearchQuery, setProfessorSearchQuery] = useState("");
   const [professorSearchResults, setProfessorSearchResults] = useState([]);
   const [isSearchFocused, setIsSearchFocused] = useState(false);
+  const [selectedProfessor, setSelectedProfessor] = useState(null);
+  const [professorDetailCard, setProfessorDetailCard] = useState(null);
+  const [routeCoordinates, setRouteCoordinates] = useState([]);
+  const [defaultOfficeBuildings, setDefaultOfficeBuildings] = useState([]);
 
   const slideAnim = useRef(new Animated.Value(SCREEN_HEIGHT)).current;
   const opacityAnim = useRef(new Animated.Value(0)).current;
   const officesSlideAnim = useRef(new Animated.Value(SCREEN_HEIGHT)).current;
   const officesOpacityAnim = useRef(new Animated.Value(0)).current;
+  const profCardSlide = useRef(new Animated.Value(SCREEN_HEIGHT)).current;
+  const profCardOpacity = useRef(new Animated.Value(0)).current;
 
-  // Filtered buildings based on search
   const filteredBuildings = useMemo(() => {
     if (!searchText.trim()) return BUILDINGS;
     const lower = searchText.toLowerCase();
-    return BUILDINGS.filter((b) =>
-      b.name.toLowerCase().includes(lower)
-    );
+    return BUILDINGS.filter((b) => b.name.toLowerCase().includes(lower));
   }, [searchText]);
 
-  // Animation control
+  const displayedMarkers = useMemo(() => {
+    const markers = [];
+
+    if (selectedOrigin) markers.push(selectedOrigin);
+    if (selectedDestination) markers.push(selectedDestination);
+
+    if (selectedProfessor && selectedProfessor.building) {
+      markers.push(selectedProfessor.building);
+    }
+
+    if (selectedBuilding) {
+      markers.push(selectedBuilding);
+    }
+
+    const uniqueMarkers = [];
+    const ids = new Set();
+    for (const m of markers) {
+      if (!ids.has(m.id)) {
+        ids.add(m.id);
+        uniqueMarkers.push(m);
+      }
+    }
+
+    return uniqueMarkers;
+  }, [
+    selectedOrigin,
+    selectedDestination,
+    selectedProfessor,
+    selectedBuilding,
+  ]);
+
   useEffect(() => {
     if (activePicker) {
       Animated.parallel([
@@ -92,6 +126,25 @@ export default function MapScreen() {
     }
   }, [activePicker]);
 
+  useEffect(() => {
+    if (selectedOrigin?.id === "building_4" && selectedDestination?.id) {
+      const destId = selectedDestination.id;
+      const path = ROUTES_FROM_B4[destId];
+      if (path) {
+        setRouteCoordinates(
+          path.map((coord) => ({
+            longitude: coord[0],
+            latitude: coord[1],
+          }))
+        );
+      } else {
+        setRouteCoordinates([]);
+      }
+    } else {
+      setRouteCoordinates([]);
+    }
+  }, [selectedOrigin, selectedDestination]);
+
   const openPicker = (type) => {
     setActivePicker(type);
   };
@@ -101,39 +154,50 @@ export default function MapScreen() {
   };
 
   const selectBuilding = (building) => {
+    if (building.isDisabled) return;
+
     if (activePicker === "origin") {
-      setSelectedOrigin(building);
+      const activeHub = BUILDINGS.find((b) => b.isHub && !b.isDisabled);
+      setSelectedOrigin(activeHub);
     } else if (activePicker === "destination") {
       setSelectedDestination(building);
     }
+    Keyboard.dismiss();
     closePicker();
   };
 
   const handleBackPress = () => {
-    // Clear trajectory
     setSelectedOrigin(null);
     setSelectedDestination(null);
-    
-    // Reset map to initial region
+
     if (mapRef.current) {
-      mapRef.current.animateToRegion({
-        latitude: 33.53878149774855,
-        longitude: -5.105949411231093,
-        latitudeDelta: 0.0025,
-        longitudeDelta: 0.0025,
-      }, 500);
+      mapRef.current.animateToRegion(
+        {
+          latitude: 33.53878149774855,
+          longitude: -5.105949411231093,
+          latitudeDelta: 0.0025,
+          longitudeDelta: 0.0025,
+        },
+        500
+      );
     }
   };
 
-  // Extract building number from building ID (e.g., "building_1_business" -> "1")
+  const awaitDirections = async (from, to) => {
+    try {
+      const res = await fetch(
+        `https://api.mapbox.com/directions/v5/mapbox/walking/${from.longitude},${from.latitude};${to.longitude},${to.latitude}?geometries=geojson&access_token=pk.eyJ1IjoiZXhhbXBsZSIsImEiOiJjbG9oZ3F3eTAwMDB5MmxwY3F6cXh5eXh5In0.fake`
+      );
+      const data = await res.json();
+      return data.routes?.[0]?.geometry?.coordinates || [];
+    } catch {
+      return [];
+    }
+  };
+
   const extractBuildingNumber = (buildingId) => {
-    // Try to match building number patterns
-    const patterns = [
-      /building[_\s]*(\d+)/i,  // building_1, building 1, etc.
-      /^building[_\s]*(\d+)/i,  // building_1_business
-      /(\d+)/,                  // Just a number
-    ];
-    
+    const patterns = [/building[_\s]*(\d+)/i, /^building[_\s]*(\d+)/i, /(\d+)/];
+
     for (const pattern of patterns) {
       const match = buildingId.match(pattern);
       if (match) {
@@ -143,13 +207,12 @@ export default function MapScreen() {
     return null;
   };
 
-  // Get offices for a specific building
   const getOfficesForBuilding = (building) => {
     const buildingNumber = extractBuildingNumber(building.id);
     if (!buildingNumber) return [];
 
     const officesByCategory = {};
-    
+
     OFFICES_DATA.forEach((category) => {
       category.items.forEach((item) => {
         if (item.BUILDING === buildingNumber) {
@@ -165,12 +228,31 @@ export default function MapScreen() {
   };
 
   const handleMarkerPress = (building) => {
+    if (selectedProfessor && selectedProfessor.building.id === building.id) {
+      setSelectedBuilding(building);
+      setShowOfficesModal(true);
+
+      Animated.parallel([
+        Animated.timing(officesSlideAnim, {
+          toValue: 0,
+          duration: 400,
+          useNativeDriver: true,
+        }),
+        Animated.timing(officesOpacityAnim, {
+          toValue: 1,
+          duration: 300,
+          useNativeDriver: true,
+        }),
+      ]).start();
+      return;
+    }
+
     const offices = getOfficesForBuilding(building);
     if (Object.keys(offices).length > 0) {
       setSelectedBuilding(building);
+      setSelectedProfessor(null);
       setShowOfficesModal(true);
-      
-      // Animate modal in
+
       Animated.parallel([
         Animated.timing(officesSlideAnim, {
           toValue: 0,
@@ -201,13 +283,14 @@ export default function MapScreen() {
     ]).start(() => {
       setShowOfficesModal(false);
       setSelectedBuilding(null);
+      setSelectedProfessor(null);
     });
   };
 
-  // Get offices data for selected building
-  const buildingOffices = selectedBuilding ? getOfficesForBuilding(selectedBuilding) : {};
+  const buildingOffices = selectedBuilding
+    ? getOfficesForBuilding(selectedBuilding)
+    : {};
 
-  // Search for professors by name (case insensitive)
   const searchProfessors = (query) => {
     if (!query.trim()) {
       setProfessorSearchResults([]);
@@ -216,17 +299,15 @@ export default function MapScreen() {
 
     const lowerQuery = query.toLowerCase().trim();
     const results = [];
-    const seenNames = new Set(); // Track seen names to avoid duplicates
+    const seenNames = new Set();
 
     OFFICES_DATA.forEach((category) => {
       category.items.forEach((item) => {
         const name = item.NAME ? item.NAME.toLowerCase() : "";
         if (name.includes(lowerQuery)) {
-          // Check if we've already seen this name (case-insensitive)
           if (!seenNames.has(name)) {
             seenNames.add(name);
-            
-            // Find the building for this office
+
             const buildingNumber = item.BUILDING;
             const building = BUILDINGS.find((b) => {
               const extractedNum = extractBuildingNumber(b.id);
@@ -255,45 +336,71 @@ export default function MapScreen() {
     setProfessorSearchQuery("");
     setProfessorSearchResults([]);
     setIsSearchFocused(false);
+    Keyboard.dismiss();
 
-    // Move to the building pin without changing zoom
-    if (professor.building && mapRef.current) {
-      // Use a reasonable zoom level that shows the building clearly
-      // This keeps the zoom at a moderate level without going to max zoom
-      mapRef.current.animateToRegion({
-        latitude: professor.building.latitude,
-        longitude: professor.building.longitude,
-        latitudeDelta: 0.002,
-        longitudeDelta: 0.002,
-      }, 500);
+    setProfessorDetailCard(professor);
 
-      // Show the offices modal for that building
-      setTimeout(() => {
-        handleMarkerPress(professor.building);
-      }, 600);
+    Animated.parallel([
+      Animated.timing(profCardSlide, {
+        toValue: 0,
+        duration: 400,
+        useNativeDriver: true,
+      }),
+      Animated.timing(profCardOpacity, {
+        toValue: 1,
+        duration: 300,
+        useNativeDriver: true,
+      }),
+    ]).start();
+  };
+
+  const handleGoFromProfessorCard = () => {
+    const building4 = BUILDINGS.find((b) => b.id === "building_4");
+    if (!building4) return;
+
+    setSelectedOrigin(building4);
+    setSelectedDestination(professorDetailCard.building);
+
+    Animated.parallel([
+      Animated.timing(profCardSlide, {
+        toValue: SCREEN_HEIGHT,
+        duration: 300,
+        useNativeDriver: true,
+      }),
+      Animated.timing(profCardOpacity, {
+        toValue: 0,
+        duration: 250,
+        useNativeDriver: true,
+      }),
+    ]).start(() => {
+      setProfessorDetailCard(null);
+    });
+
+    if (mapRef.current && professorDetailCard.building) {
+      mapRef.current.fitToCoordinates(
+        [
+          { latitude: building4.latitude, longitude: building4.longitude },
+          {
+            latitude: professorDetailCard.building.latitude,
+            longitude: professorDetailCard.building.longitude,
+          },
+        ],
+        {
+          edgePadding: { top: 100, right: 80, bottom: 300, left: 80 },
+          animated: true,
+        }
+      );
     }
   };
 
   const pickerTitle = activePicker === "origin" ? "Where from?" : "Where to?";
 
-  // Auto-zoom to route when both origin & destination are selected
-  useEffect(() => {
-    if (selectedOrigin && selectedDestination && mapRef.current) {
-      const coords = getRouteCoordinates(selectedOrigin.id, selectedDestination.id);
-      if (coords.length > 1) {
-        mapRef.current.fitToCoordinates(coords, {
-          edgePadding: { top: 100, right: 80, bottom: 300, left: 80 },
-          animated: true,
-        });
-      }
-    }
-  }, [selectedOrigin, selectedDestination]);
-
   return (
     <SafeAreaView style={styles.container} edges={["top"]}>
-      {/* Professor Search Bar - Hide when trajectory is shown */}
       {!(selectedOrigin && selectedDestination) && (
-        <View style={[styles.professorSearchContainer, { top: insets.top + 16 }]}>
+        <View
+          style={[styles.professorSearchContainer, { top: insets.top + 16 }]}
+        >
           <View style={styles.professorSearchWrapper}>
             <Text style={styles.professorSearchIcon}>🔍</Text>
             <TextInput
@@ -302,7 +409,14 @@ export default function MapScreen() {
               placeholderTextColor="#999"
               value={professorSearchQuery}
               onChangeText={handleProfessorSearchChange}
-              onFocus={() => setIsSearchFocused(true)}
+              onFocus={() => {
+                if (isSearchFocused && professorSearchQuery.trim() === "") {
+                  setIsSearchFocused(false);
+                  setProfessorSearchResults([]);
+                } else {
+                  setIsSearchFocused(true);
+                }
+              }}
               onBlur={() => {
                 // Delay to allow click on results
                 setTimeout(() => setIsSearchFocused(false), 200);
@@ -324,54 +438,65 @@ export default function MapScreen() {
             )}
           </View>
 
-          {/* Search Results Dropdown */}
-          {isSearchFocused && professorSearchQuery.trim() && professorSearchResults.length > 0 && (
-            <View style={styles.searchResultsDropdown}>
-              <FlatList
-                data={professorSearchResults}
-                keyExtractor={(item, index) => `${item.NAME}-${index}`}
-                style={styles.searchResultsList}
-                keyboardShouldPersistTaps="handled"
-                renderItem={({ item }) => (
-                  <TouchableOpacity
-                    style={styles.searchResultItem}
-                    onPress={() => handleSelectProfessor(item)}
-                    activeOpacity={0.7}
-                  >
-                    <View style={styles.searchResultContent}>
-                      <Text style={styles.searchResultName}>{item.NAME}</Text>
-                      {item.DESIGNATION && (
-                        <Text style={styles.searchResultDesignation}>{item.DESIGNATION}</Text>
-                      )}
-                      <View style={styles.searchResultDetails}>
-                        {item.building && (
-                          <Text style={styles.searchResultBuilding}>
-                            📍 {item.building.name}
+          {isSearchFocused &&
+            professorSearchQuery.trim() &&
+            professorSearchResults.length > 0 && (
+              <View
+                style={styles.searchResultsDropdown}
+                pointerEvents="box-none"
+              >
+                <FlatList
+                  data={professorSearchResults}
+                  keyExtractor={(item, index) => `${item.NAME}-${index}`}
+                  style={styles.searchResultsList}
+                  keyboardShouldPersistTaps="handled"
+                  renderItem={({ item }) => (
+                    <TouchableOpacity
+                      style={styles.searchResultItem}
+                      onPress={() => handleSelectProfessor(item)}
+                      activeOpacity={0.7}
+                    >
+                      <View style={styles.searchResultContent}>
+                        <Text style={styles.searchResultName}>{item.NAME}</Text>
+                        {item.DESIGNATION && (
+                          <Text style={styles.searchResultDesignation}>
+                            {item.DESIGNATION}
                           </Text>
                         )}
-                        {item.OFFICE && (
-                          <Text style={styles.searchResultOffice}>🚪 {item.OFFICE}</Text>
-                        )}
+                        <View style={styles.searchResultDetails}>
+                          {item.building && (
+                            <Text style={styles.searchResultBuilding}>
+                              📍 {item.building.name}
+                            </Text>
+                          )}
+                          {item.OFFICE && (
+                            <Text style={styles.searchResultOffice}>
+                              🚪 {item.OFFICE}
+                            </Text>
+                          )}
+                        </View>
                       </View>
-                    </View>
-                  </TouchableOpacity>
-                )}
-              />
-            </View>
-          )}
-
-          {/* No Results Message */}
-          {isSearchFocused && professorSearchQuery.trim() && professorSearchResults.length === 0 && (
-            <View style={styles.searchResultsDropdown}>
-              <View style={styles.noResultsContainer}>
-                <Text style={styles.noResultsText}>No professors found</Text>
+                    </TouchableOpacity>
+                  )}
+                />
               </View>
-            </View>
-          )}
+            )}
+
+          {isSearchFocused &&
+            professorSearchQuery.trim() &&
+            professorSearchResults.length === 0 && (
+              <View
+                style={styles.searchResultsDropdown}
+                pointerEvents="box-none"
+              >
+                <View style={styles.noResultsContainer}>
+                  <Text style={styles.noResultsText}>No professors found</Text>
+                </View>
+              </View>
+            )}
         </View>
       )}
 
-      {/* Back Button - Show when trajectory is displayed */}
       {selectedOrigin && selectedDestination && !activePicker && (
         <TouchableOpacity
           style={[styles.backButton, { top: insets.top + 16 }]}
@@ -385,10 +510,8 @@ export default function MapScreen() {
         </TouchableOpacity>
       )}
 
-      {/* Picker Buttons (only show when picker is closed and search is not focused) */}
       {!activePicker && !isSearchFocused && (
         <View style={styles.pickerContainer}>
-          {/* Origin Picker */}
           <TouchableOpacity
             style={styles.pickerButton}
             onPress={() => openPicker("origin")}
@@ -399,25 +522,41 @@ export default function MapScreen() {
             </View>
             <View style={styles.pickerTextContainer}>
               <Text style={styles.pickerLabel}>From</Text>
-              <Text style={[styles.pickerValue, !selectedOrigin && styles.placeholder]} numberOfLines={1}>
+              <Text
+                style={[
+                  styles.pickerValue,
+                  !selectedOrigin && styles.placeholder,
+                ]}
+                numberOfLines={1}
+              >
                 {selectedOrigin?.name || "Select starting point"}
               </Text>
             </View>
             <ChevronDownIcon color="#666" size={20} />
           </TouchableOpacity>
 
-          {/* Destination Picker */}
           <TouchableOpacity
             style={styles.pickerButton}
             onPress={() => openPicker("destination")}
             activeOpacity={0.8}
           >
             <View style={[styles.iconCircle, { backgroundColor: "#E8F5E9" }]}>
-              <View style={[styles.dot, { backgroundColor: AUI_COLORS.primaryGreen }]} />
+              <View
+                style={[
+                  styles.dot,
+                  { backgroundColor: AUI_COLORS.primaryGreen },
+                ]}
+              />
             </View>
             <View style={styles.pickerTextContainer}>
               <Text style={styles.pickerLabel}>To</Text>
-              <Text style={[styles.pickerValue, !selectedDestination && styles.placeholder]} numberOfLines={1}>
+              <Text
+                style={[
+                  styles.pickerValue,
+                  !selectedDestination && styles.placeholder,
+                ]}
+                numberOfLines={1}
+              >
                 {selectedDestination?.name || "Select destination"}
               </Text>
             </View>
@@ -426,47 +565,57 @@ export default function MapScreen() {
         </View>
       )}
 
-      {/* Map */}
       <View style={styles.mapContainer}>
         <MapView
           ref={mapRef}
-          mapType="none"
           style={styles.map}
+          mapType="satellite"
           initialRegion={{
             latitude: 33.53878149774855,
             longitude: -5.105949411231093,
             latitudeDelta: 0.0025,
             longitudeDelta: 0.0025,
           }}
-          minZoomLevel={15}
-          maxZoomLevel={17}
-          toolbarEnabled={false}
-          zoomEnabled={true}
-          scrollEnabled={true}
         >
-          <UrlTile
-            urlTemplate="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
-            maximumZ={19}
-            minimumZ={16}
-            flipY={false}
-            shouldReplaceMapContent={true}
-            zIndex={-1}
-          />
+          {displayedMarkers.map((building) => {
+            const isOrigin =
+              selectedOrigin && building.id === selectedOrigin.id;
 
-          {BUILDINGS.map((building) => (
-            <Marker
-              key={building.id}
-              coordinate={{ latitude: building.latitude, longitude: building.longitude }}
-              title={building.name}
-              onPress={() => handleMarkerPress(building)}
-            />
-          ))}
-          
-          {selectedOrigin && selectedDestination && (
+            return (
+              <Marker
+                key={building.id}
+                coordinate={{
+                  latitude: building.latitude,
+                  longitude: building.longitude,
+                }}
+                title={building.name}
+                anchor={{ x: 0.5, y: 0.5 }}
+                centerOffset={{ x: 0, y: 0 }}
+                onPress={() => handleMarkerPress(building)}
+              >
+                <View
+                  style={{
+                    width: isOrigin ? 26 : 30,
+                    height: isOrigin ? 26 : 30,
+                    backgroundColor: isOrigin ? "#60a5fa" : "#2563eb",
+                    borderRadius: isOrigin ? 13 : 15,
+                    borderWidth: 3,
+                    borderColor: "#fff",
+                    shadowColor: "#000",
+                    shadowOffset: { width: 0, height: 2 },
+                    shadowOpacity: 0.3,
+                    shadowRadius: 3,
+                    elevation: 6,
+                  }}
+                />
+              </Marker>
+            );
+          })}
+          {routeCoordinates.length > 0 && (
             <Polyline
-              coordinates={getRouteCoordinates(selectedOrigin.id, selectedDestination.id)}
-              strokeWidth={7}
+              coordinates={routeCoordinates}
               strokeColor="#2563eb"
+              strokeWidth={6}
               lineCap="round"
               lineJoin="round"
             />
@@ -474,10 +623,17 @@ export default function MapScreen() {
         </MapView>
       </View>
 
-      {/* Single Full-Screen Picker Modal */}
-      <Modal visible={!!activePicker} transparent animationType="none" onRequestClose={closePicker} statusBarTranslucent>
+      <Modal
+        visible={!!activePicker}
+        transparent
+        animationType="none"
+        onRequestClose={closePicker}
+        statusBarTranslucent
+      >
         <View style={styles.modalContainer}>
-          <Animated.View style={[styles.modalOverlay, { opacity: opacityAnim }]}>
+          <Animated.View
+            style={[styles.modalOverlay, { opacity: opacityAnim }]}
+          >
             <TouchableOpacity
               style={StyleSheet.absoluteFill}
               activeOpacity={1}
@@ -498,18 +654,19 @@ export default function MapScreen() {
               behavior={Platform.OS === "ios" ? "padding" : undefined}
               style={{ flex: 1 }}
             >
-              {/* Header */}
               <View style={styles.sheetHeader}>
                 <View style={styles.dragHandle} />
                 <View style={styles.headerTopRow}>
                   <Text style={styles.sheetTitle}>{pickerTitle}</Text>
-                  <TouchableOpacity onPress={closePicker} style={styles.closeButton}>
+                  <TouchableOpacity
+                    onPress={closePicker}
+                    style={styles.closeButton}
+                  >
                     <Text style={styles.closeText}>Close</Text>
                   </TouchableOpacity>
                 </View>
               </View>
 
-              {/* Search Bar */}
               <View style={styles.searchContainer}>
                 <View style={styles.searchWrapper}>
                   <Text style={styles.searchIcon}>🔍</Text>
@@ -525,33 +682,73 @@ export default function MapScreen() {
                 </View>
               </View>
 
-              {/* List */}
               <FlatList
                 data={filteredBuildings}
                 keyExtractor={(item) => item.id.toString()}
                 style={styles.list}
                 contentContainerStyle={styles.listContent}
                 showsVerticalScrollIndicator={false}
+                keyboardShouldPersistTaps="handled"
                 renderItem={({ item }) => {
+                  const isOriginPicker = activePicker === "origin";
+                  const isHub = item.isHub === true;
+
+                  if (isOriginPicker && !isHub) return null;
+
+                  if (
+                    !isOriginPicker &&
+                    !ROUTES_FROM_B4.hasOwnProperty(item.id)
+                  )
+                    return null;
+
                   const isSelected =
-                    (activePicker === "origin" && selectedOrigin?.id === item.id) ||
-                    (activePicker === "destination" && selectedDestination?.id === item.id);
+                    (isOriginPicker && selectedOrigin?.id === item.id) ||
+                    (!isOriginPicker && selectedDestination?.id === item.id);
+
+                  const isDisabled = item.isDisabled === true;
 
                   return (
                     <TouchableOpacity
-                      style={[styles.sheetItem, isSelected && styles.sheetItemSelected]}
-                      onPress={() => selectBuilding(item)}
-                      activeOpacity={0.7}
+                      style={[
+                        styles.sheetItem,
+                        isSelected && styles.sheetItemSelected,
+                        isDisabled && { opacity: 0.6 },
+                      ]}
+                      onPress={() => !isDisabled && selectBuilding(item)}
+                      activeOpacity={isDisabled ? 1 : 0.7}
+                      disabled={isDisabled}
                     >
-                      <View style={styles.sheetItemContent}>
-                        <View style={[styles.itemIcon, { backgroundColor: isSelected ? AUI_COLORS.primaryGreen : "#F5F5F5" }]}>
-                          <Text style={{ fontSize: 16 }}>🏢</Text>
-                        </View>
-                        <Text style={[styles.sheetItemText, isSelected && styles.sheetItemTextSelected]}>
-                          {item.name}
-                        </Text>
+                      <Text
+                        style={[
+                          styles.sheetItemText,
+                          { fontSize: 16, paddingLeft: 8 },
+                          isSelected && {
+                            fontWeight: "700",
+                            color: AUI_COLORS.primaryGreen,
+                          },
+                          isDisabled && { color: "#999", fontStyle: "italic" },
+                        ]}
+                        numberOfLines={2}
+                      >
+                        {item.name}
+                      </Text>
+
+                      <View style={{ marginLeft: "auto", paddingRight: 12 }}>
+                        {isSelected && (
+                          <Text style={{ fontSize: 20 }}>Checkmark</Text>
+                        )}
+                        {isDisabled && (
+                          <Text
+                            style={{
+                              color: "#999",
+                              fontSize: 12,
+                              fontStyle: "italic",
+                            }}
+                          >
+                            Coming soon
+                          </Text>
+                        )}
                       </View>
-                      {isSelected && <Text style={styles.checkmark}>✓</Text>}
                     </TouchableOpacity>
                   );
                 }}
@@ -561,10 +758,17 @@ export default function MapScreen() {
         </View>
       </Modal>
 
-      {/* Offices Modal */}
-      <Modal visible={showOfficesModal} transparent animationType="none" onRequestClose={closeOfficesModal} statusBarTranslucent>
+      <Modal
+        visible={showOfficesModal}
+        transparent
+        animationType="none"
+        onRequestClose={closeOfficesModal}
+        statusBarTranslucent
+      >
         <View style={styles.modalContainer}>
-          <Animated.View style={[styles.modalOverlay, { opacity: officesOpacityAnim }]}>
+          <Animated.View
+            style={[styles.modalOverlay, { opacity: officesOpacityAnim }]}
+          >
             <TouchableOpacity
               style={StyleSheet.absoluteFill}
               activeOpacity={1}
@@ -576,83 +780,336 @@ export default function MapScreen() {
             style={[
               styles.officesSheet,
               {
-                height: SCREEN_HEIGHT * 0.85,
                 transform: [{ translateY: officesSlideAnim }],
               },
             ]}
           >
-            {/* Header */}
-            <View style={styles.officesHeader}>
-              <View style={styles.dragHandle} />
-              <View style={styles.headerTopRow}>
-                <View style={styles.headerTitleContainer}>
-                  <Text style={styles.officesTitle}>{selectedBuilding?.name || "Offices"}</Text>
-                  <Text style={styles.officesSubtitle}>
-                    {Object.values(buildingOffices).reduce((sum, items) => sum + items.length, 0)} offices found
-                  </Text>
-                </View>
-                <TouchableOpacity onPress={closeOfficesModal} style={styles.closeButton}>
-                  <Text style={styles.closeText}>Close</Text>
-                </TouchableOpacity>
-              </View>
-            </View>
-
-            {/* Offices List */}
-            <FlatList
-              data={Object.entries(buildingOffices)}
-              keyExtractor={([category]) => category}
-              style={styles.officesList}
-              contentContainerStyle={styles.officesListContent}
-              showsVerticalScrollIndicator={false}
-              renderItem={({ item: [category, offices] }) => (
-                <View style={styles.categorySection}>
-                  <View style={styles.categoryHeader}>
-                    <Text style={styles.categoryTitle}>{category}</Text>
-                    <Text style={styles.categoryCount}>{offices.length} {offices.length === 1 ? 'office' : 'offices'}</Text>
+            {selectedProfessor ? (
+              <View style={{ flex: 1 }}>
+                <View style={styles.officesHeader}>
+                  <View style={styles.dragHandle} />
+                  <View style={styles.headerTopRow}>
+                    <View style={styles.headerTitleContainer}>
+                      <Text style={styles.officesTitle}>Professor Details</Text>
+                    </View>
+                    <TouchableOpacity
+                      onPress={closeOfficesModal}
+                      style={styles.closeButton}
+                    >
+                      <Text style={styles.closeText}>Close</Text>
+                    </TouchableOpacity>
                   </View>
-                  {offices.map((office, index) => (
-                    <View key={index} style={styles.officeCard}>
-                      <View style={styles.officeCardHeader}>
-                        <View style={styles.officeIcon}>
-                          <Text style={styles.officeIconText}>👤</Text>
-                        </View>
-                        <View style={styles.officeInfo}>
-                          <Text style={styles.officeName}>{office.NAME}</Text>
-                          {office.DESIGNATION && (
-                            <Text style={styles.officeDesignation}>{office.DESIGNATION}</Text>
-                          )}
-                        </View>
+                </View>
+
+                <View style={{ padding: 24 }}>
+                  <View style={styles.officeCard}>
+                    <View style={styles.officeCardHeader}>
+                      <View style={styles.officeIcon}>
+                        <Text style={styles.officeIconText}>👤</Text>
                       </View>
-                      
-                      <View style={styles.officeDetails}>
-                        {office.EXT && (
-                          <View style={styles.officeDetailRow}>
-                            <Text style={styles.officeDetailLabel}>📞 Ext:</Text>
-                            <Text style={styles.officeDetailValue}>{office.EXT}</Text>
-                          </View>
-                        )}
-                        {office.OFFICE && (
-                          <View style={styles.officeDetailRow}>
-                            <Text style={styles.officeDetailLabel}>🚪 Office:</Text>
-                            <Text style={styles.officeDetailValue}>{office.OFFICE}</Text>
-                          </View>
-                        )}
-                        {office.Email && (
-                          <View style={styles.officeDetailRow}>
-                            <Text style={styles.officeDetailLabel}>✉️ Email:</Text>
-                            <Text style={styles.officeDetailValue}>{office.Email}</Text>
-                          </View>
+                      <View style={styles.officeInfo}>
+                        <Text style={styles.officeName}>
+                          {selectedProfessor.NAME}
+                        </Text>
+                        {selectedProfessor.DESIGNATION && (
+                          <Text style={styles.officeDesignation}>
+                            {selectedProfessor.DESIGNATION}
+                          </Text>
                         )}
                       </View>
                     </View>
-                  ))}
+
+                    <View style={styles.officeDetails}>
+                      {selectedProfessor.building && (
+                        <View style={styles.officeDetailRow}>
+                          <Text style={styles.officeDetailLabel}>
+                            📍 Building:
+                          </Text>
+                          <Text style={styles.officeDetailValue}>
+                            {selectedProfessor.building.name}
+                          </Text>
+                        </View>
+                      )}
+                      {selectedProfessor.EXT && (
+                        <View style={styles.officeDetailRow}>
+                          <Text style={styles.officeDetailLabel}>📞 Ext:</Text>
+                          <Text style={styles.officeDetailValue}>
+                            {selectedProfessor.EXT}
+                          </Text>
+                        </View>
+                      )}
+                      {selectedProfessor.OFFICE && (
+                        <View style={styles.officeDetailRow}>
+                          <Text style={styles.officeDetailLabel}>
+                            🚪 Office:
+                          </Text>
+                          <Text style={styles.officeDetailValue}>
+                            {selectedProfessor.OFFICE}
+                          </Text>
+                        </View>
+                      )}
+                      {selectedProfessor.Email && (
+                        <View style={styles.officeDetailRow}>
+                          <Text style={styles.officeDetailLabel}>
+                            ✉️ Email:
+                          </Text>
+                          <Text style={styles.officeDetailValue}>
+                            {selectedProfessor.Email}
+                          </Text>
+                        </View>
+                      )}
+                    </View>
+                  </View>
+
+                  <TouchableOpacity
+                    style={{
+                      backgroundColor: "#2563eb",
+                      paddingVertical: 16,
+                      borderRadius: 16,
+                      alignItems: "center",
+                      marginTop: 24,
+                      marginBottom: 24,
+                      shadowColor: "#2563eb",
+                      shadowOffset: { width: 0, height: 4 },
+                      shadowOpacity: 0.3,
+                      shadowRadius: 8,
+                      elevation: 8,
+                    }}
+                    onPress={() => {
+                      console.log("Path will be displayed");
+                      closeOfficesModal();
+                    }}
+                    activeOpacity={0.8}
+                  >
+                    <Text
+                      style={{
+                        color: "white",
+                        fontWeight: "700",
+                        fontSize: 18,
+                      }}
+                    >
+                      Go
+                    </Text>
+                  </TouchableOpacity>
                 </View>
-              )}
-            />
+              </View>
+            ) : (
+              <>
+                <View style={styles.officesHeader}>
+                  <View style={styles.dragHandle} />
+                  <View style={styles.headerTopRow}>
+                    <View style={styles.headerTitleContainer}>
+                      <Text style={styles.officesTitle}>
+                        {selectedBuilding?.name || "Offices"}
+                      </Text>
+                      <Text style={styles.officesSubtitle}>
+                        {Object.values(buildingOffices).reduce(
+                          (sum, items) => sum + items.length,
+                          0
+                        )}{" "}
+                        offices found
+                      </Text>
+                    </View>
+                    <TouchableOpacity
+                      onPress={closeOfficesModal}
+                      style={styles.closeButton}
+                    >
+                      <Text style={styles.closeText}>Close</Text>
+                    </TouchableOpacity>
+                  </View>
+                </View>
+
+                <FlatList
+                  data={Object.entries(buildingOffices)}
+                  keyExtractor={([category]) => category}
+                  style={styles.officesList}
+                  contentContainerStyle={styles.officesListContent}
+                  showsVerticalScrollIndicator={false}
+                  renderItem={({ item }) => {
+                    const isSelected =
+                      (activePicker === "origin" &&
+                        selectedOrigin?.id === item.id) ||
+                      (activePicker === "destination" &&
+                        selectedDestination?.id === item.id);
+
+                    const isDisabled = item.isDisabled;
+
+                    return (
+                      <TouchableOpacity
+                        style={[
+                          styles.sheetItem,
+                          isSelected && styles.sheetItemSelected,
+                          isDisabled && styles.sheetItemDisabled,
+                        ]}
+                        onPress={() => !isDisabled && selectBuilding(item)}
+                        activeOpacity={isDisabled ? 1 : 0.7}
+                        disabled={isDisabled}
+                      >
+                        <View style={styles.sheetItemContent}>
+                          <View
+                            style={[
+                              styles.itemIcon,
+                              {
+                                backgroundColor: isDisabled
+                                  ? "#e0e0e0"
+                                  : isSelected
+                                  ? AUI_COLORS.primaryGreen
+                                  : "#f5f5f5",
+                              },
+                            ]}
+                          >
+                            <Text style={{ fontSize: 22 }}>
+                              {item.isHub ? "Dashboard" : "Building"}
+                            </Text>
+                          </View>
+
+                          <Text
+                            style={[
+                              styles.sheetItemText,
+                              isSelected && {
+                                color: AUI_COLORS.primaryGreen,
+                                fontWeight: "700",
+                              },
+                              isDisabled && {
+                                color: "#aaa",
+                                fontStyle: "italic",
+                              },
+                            ]}
+                            numberOfLines={2}
+                          >
+                            {item.name}
+                          </Text>
+                        </View>
+
+                        {isSelected && !isDisabled && (
+                          <Text style={{ fontSize: 20, marginRight: 8 }}>
+                            Checkmark
+                          </Text>
+                        )}
+                        {isDisabled && (
+                          <Text
+                            style={{
+                              color: "#999",
+                              fontSize: 13,
+                              fontStyle: "italic",
+                              marginRight: 8,
+                            }}
+                          >
+                            Coming soon
+                          </Text>
+                        )}
+                      </TouchableOpacity>
+                    );
+                  }}
+                />
+              </>
+            )}
           </Animated.View>
         </View>
       </Modal>
 
+      <Modal visible={!!professorDetailCard} transparent animationType="none">
+        <View style={styles.modalContainer}>
+          <Animated.View
+            style={[styles.modalOverlay, { opacity: profCardOpacity }]}
+            pointerEvents={professorDetailCard ? "auto" : "none"}
+          >
+            <TouchableOpacity
+              style={StyleSheet.absoluteFill}
+              activeOpacity={1}
+              onPress={() => {
+                Animated.parallel([
+                  Animated.timing(profCardSlide, {
+                    toValue: SCREEN_HEIGHT,
+                    duration: 300,
+                    useNativeDriver: true,
+                  }),
+                  Animated.timing(profCardOpacity, {
+                    toValue: 0,
+                    duration: 250,
+                    useNativeDriver: true,
+                  }),
+                ]).start(() => setProfessorDetailCard(null));
+              }}
+            />
+          </Animated.View>
+
+          <Animated.View
+            style={[
+              styles.officesSheet,
+              {
+                transform: [{ translateY: profCardSlide }],
+              },
+            ]}
+          >
+            {professorDetailCard && (
+              <View style={{ flex: 1, padding: 24, paddingTop: 12 }}>
+                <View style={styles.dragHandle} />
+
+                <Text style={styles.officesTitle}>
+                  {professorDetailCard.NAME}
+                </Text>
+                {professorDetailCard.DESIGNATION && (
+                  <Text
+                    style={{ fontSize: 16, color: "#666", marginBottom: 16 }}
+                  >
+                    {professorDetailCard.DESIGNATION}
+                  </Text>
+                )}
+
+                <View style={{ marginBottom: 24 }}>
+                  <Text
+                    style={{ fontSize: 15, color: "#444", marginBottom: 6 }}
+                  >
+                    Location: {professorDetailCard.building?.name || "Unknown"}
+                  </Text>
+                  {professorDetailCard.OFFICE && (
+                    <Text style={{ fontSize: 15, color: "#444" }}>
+                      Office: {professorDetailCard.OFFICE}
+                    </Text>
+                  )}
+                </View>
+
+                <TouchableOpacity
+                  style={{
+                    backgroundColor: AUI_COLORS.primaryGreen,
+                    paddingVertical: 18,
+                    borderRadius: 20,
+                    alignItems: "center",
+                  }}
+                  onPress={handleGoFromProfessorCard}
+                >
+                  <Text
+                    style={{ color: "#fff", fontSize: 20, fontWeight: "700" }}
+                  >
+                    Go Now
+                  </Text>
+                </TouchableOpacity>
+
+                <TouchableOpacity
+                  style={{ marginTop: 16, alignItems: "center" }}
+                  onPress={() => {
+                    Animated.parallel([
+                      Animated.timing(profCardSlide, {
+                        toValue: SCREEN_HEIGHT,
+                        duration: 300,
+                        useNativeDriver: true,
+                      }),
+                      Animated.timing(profCardOpacity, {
+                        toValue: 0,
+                        duration: 250,
+                        useNativeDriver: true,
+                      }),
+                    ]).start(() => setProfessorDetailCard(null));
+                  }}
+                >
+                  <Text style={{ color: "#999", fontSize: 16 }}>Cancel</Text>
+                </TouchableOpacity>
+              </View>
+            )}
+          </Animated.View>
+        </View>
+      </Modal>
     </SafeAreaView>
   );
 }
@@ -708,9 +1165,8 @@ const styles = StyleSheet.create({
   placeholder: { color: "#999", fontWeight: "400" },
 
   mapContainer: { flex: 1, overflow: "hidden" },
-  map: { width: "100%", height: "105%" },
+  map: { width: "100%", height: "105%", flex: 1 },
 
-  // Modal & Sheet
   modalContainer: {
     flex: 1,
   },
@@ -720,7 +1176,7 @@ const styles = StyleSheet.create({
   },
   pickerSheet: {
     position: "absolute",
-    bottom: -50, // Extend below screen to cover any gaps
+    bottom: -50,
     left: 0,
     right: 0,
     backgroundColor: "#fff",
@@ -732,7 +1188,7 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.2,
     shadowRadius: 16,
     elevation: 24,
-    paddingBottom: 50, // Compensate for the negative bottom
+    paddingBottom: 50,
   },
   sheetHeader: {
     paddingHorizontal: 24,
@@ -875,10 +1331,9 @@ const styles = StyleSheet.create({
     fontWeight: "600",
     marginLeft: 8,
   },
-  // Offices Modal Styles
   officesSheet: {
     position: "absolute",
-    bottom: -50,
+    bottom: 0,
     left: 0,
     right: 0,
     backgroundColor: "#fff",
@@ -890,7 +1345,7 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.2,
     shadowRadius: 16,
     elevation: 24,
-    paddingBottom: 50,
+    maxHeight: "85%",
   },
   officesHeader: {
     paddingHorizontal: 24,
@@ -1148,5 +1603,12 @@ const styles = StyleSheet.create({
     color: "#999",
     textAlign: "center",
     lineHeight: 24,
+  },
+  sheetItemDisabled: {
+    backgroundColor: "#f9f9f9",
+  },
+  sheetItemTextDisabled: {
+    color: "#aaa",
+    fontStyle: "italic",
   },
 });

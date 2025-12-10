@@ -5,7 +5,6 @@ import {
   StyleSheet,
   TouchableOpacity,
   Dimensions,
-  ScrollView,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { LinearGradient } from "expo-linear-gradient";
@@ -78,11 +77,8 @@ export default function HomeScreen() {
         <View style={styles.accentCircle3} />
         <View style={styles.accentCircle4} />
 
-        <ScrollView
-          contentContainerStyle={styles.scrollContent}
-          showsVerticalScrollIndicator={false}
-        >
-          {/* Illustration Section - 70% of screen height */}
+        <View style={styles.contentContainer}>
+          {/* Illustration Section */}
           <View style={styles.illustrationSection}>
             <IllustrationSlider />
           </View>
@@ -91,10 +87,7 @@ export default function HomeScreen() {
           <View style={styles.titleSection}>
             <Text style={styles.title}>Navigate AUI Campus</Text>
           </View>
-
-          {/* Spacer */}
-          <View style={styles.spacer} />
-        </ScrollView>
+        </View>
 
         {/* Go Button - Fixed at bottom */}
         <View style={styles.buttonContainer}>
@@ -128,17 +121,17 @@ const styles = StyleSheet.create({
     height: "100%",
     position: "relative",
   },
-  scrollContent: {
-    flexGrow: 1,
-    paddingBottom: 100, // Space for button
+  contentContainer: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+    paddingBottom: 100,
   },
   illustrationSection: {
-    marginTop: 70,
-    height: height * 0.8,
+    flex: 1,
     width: "100%",
     justifyContent: "center",
     alignItems: "center",
-    paddingTop: 20,
   },
   accentCircle1: {
     position: "absolute",
@@ -182,20 +175,16 @@ const styles = StyleSheet.create({
   },
   titleSection: {
     paddingHorizontal: 32,
-    paddingTop: 10,
+    paddingBottom: 40,
     alignItems: "center",
+    zIndex: 10,
   },
   title: {
-    marginTop: -60,
-    fontSize: 18,
-    fontWeight: "600",
+    fontSize: 24,
+    fontWeight: "700",
     color: "black",
-    letterSpacing: -0.3,
+    letterSpacing: -0.5,
     textAlign: "center",
-    lineHeight: 40,
-  },
-  spacer: {
-    height: 10,
   },
   buttonContainer: {
     position: "absolute",
@@ -203,7 +192,7 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     paddingHorizontal: 24,
-    paddingBottom: 15,
+    paddingBottom: 30,
     paddingTop: 16,
     backgroundColor: "transparent",
   },
@@ -220,7 +209,7 @@ const styles = StyleSheet.create({
     borderRadius: 30,
   },
   goButton: {
-    paddingVertical: 12,
+    paddingVertical: 16,
     paddingHorizontal: 32,
     borderRadius: 20,
     alignItems: "center",
@@ -228,7 +217,7 @@ const styles = StyleSheet.create({
   },
   goButtonText: {
     fontSize: 18,
-    fontWeight: "600",
+    fontWeight: "700",
     color: AUI_COLORS.white,
     letterSpacing: 0.5,
   },

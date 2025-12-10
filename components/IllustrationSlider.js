@@ -16,7 +16,7 @@ import WalkStatsIllustration from "../assets/illustrations/undraw_walk-stats_g34
 import DestinationIllustration from "../assets/illustrations/undraw_destination_fkst.svg";
 
 const { width, height } = Dimensions.get("window");
-const ILLUSTRATION_HEIGHT = height * 0.8;
+const ILLUSTRATION_HEIGHT = height * 0.6;
 const CARD_WIDTH = width * 0.7;
 const CARD_SPACING = 8;
 const SIDE_PADDING = (width - CARD_WIDTH) / 2;
